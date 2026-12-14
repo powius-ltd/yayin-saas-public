@@ -1,0 +1,5 @@
+"id","Description","Created date (UTC)","Amount","Amount Refunded","Currency","Status","Customer ID","Customer Email"
+"ch_e2e_1","Coaching 1:1","{{D0}} 10:15:00","149.00","0.00","usd","Paid","cus_e2e_1","Buyer.One@example.com"
+"ch_e2e_2","Group course","{{D0}} 12:00:00","49.00","0.00","usd","Paid","cus_e2e_2","buyer.two@example.com"
+"ch_e2e_3","Workshop","{{D0}} 18:30:00","1250.50","0.00","try","Paid","cus_e2e_3","buyer.three@example.com"
+"ch_e2e_4","Group course","{{D0}} 09:00:00","49.00","0.00","usd","Failed","cus_e2e_4","buyer.four@example.com"

@@ -1,0 +1,73 @@
+/* Video analizi: düğme/çip, kart (iletişim kutusu), anatomi şeridi, "tutanlarda ne var" tablosu. Yalnız tokens.css değişkenleri. */
+.an-action{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-2)}
+.an-btn{min-height:var(--touch-min);padding:0 var(--sp-4);font-size:var(--fs-s)}
+.an-chip{display:inline-flex;align-items:center;min-height:calc(var(--touch-min) / 2);padding:0 var(--sp-2);border:1px solid var(--line);border-radius:var(--radius-pill);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--text-muted);background:var(--surface-faint)}
+.an-chip.is-running{color:var(--brand-strong);border-color:var(--brand-line);background:var(--status-running-soft)}
+.an-chip.is-done,.an-chip.is-partial{color:var(--status-success);border-color:var(--status-success)}
+.an-chip.is-failed{color:var(--danger);border-color:var(--danger);background:var(--danger-soft)}
+.an-msg{flex-basis:100%;font-size:var(--fs-xs)}
+.an-msg.is-error{color:var(--danger)}
+
+.an-scrim{z-index:var(--z-card)}
+.an-card{position:fixed;top:0;right:0;bottom:0;width:min(var(--card-w),100%);background:var(--surface);border-left:1px solid var(--line);box-shadow:var(--shadow-panel);z-index:var(--z-card);display:flex;flex-direction:column}
+.an-body{gap:var(--sp-4)}
+.an-meta{display:flex;flex-wrap:wrap;gap:var(--sp-1) var(--sp-3);font-size:var(--fs-s);font-weight:var(--fw-medium)}
+.an-meta span+span::before{content:"·";margin-right:var(--sp-3);color:var(--text-faint)}
+.an-legend{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-1) var(--sp-2);font-size:var(--fs-xs);color:var(--text-muted)}
+.an-src{display:inline-flex;align-items:center;margin-left:var(--sp-2);padding:0 var(--sp-1);border:1px solid var(--line-strong);border-radius:var(--radius-s);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--text-muted);background:var(--surface);white-space:nowrap;vertical-align:middle}
+.an-legend .an-src{margin-left:0}
+.an-src.is-model{border-style:dashed}
+.an-src.is-karma{border-style:dotted}
+.an-risk.is-health{background:var(--surface-muted);color:var(--text-muted)}
+.an-health-note{font-size:var(--fs-xs);color:var(--text-muted)}
+.an-risk .an-health-note{display:block;margin-top:var(--sp-1)}
+
+.an-sec{display:flex;flex-direction:column;gap:var(--sp-2);padding-top:var(--sp-4);border-top:1px solid var(--line-faint)}
+.an-sec-title{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-2);font-size:var(--fs-s);font-weight:var(--fw-bold);color:var(--text)}
+.an-quote{margin:0;padding:var(--sp-2) var(--sp-3);border-left:var(--line-w) solid var(--brand);background:var(--brand-faint);font-size:var(--fs-m);font-weight:var(--fw-medium)}
+.an-dl{margin:0;display:flex;flex-direction:column;gap:var(--sp-1)}
+.an-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--sp-3);font-size:var(--fs-s)}
+.an-row dt{color:var(--text-muted)}
+.an-row dd{margin:0;overflow-wrap:anywhere}
+.an-list,.an-scenes,.an-seg-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--sp-2);font-size:var(--fs-s)}
+.an-scenes li,.an-seg-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--sp-1) var(--sp-2);overflow-wrap:anywhere}
+.an-scenes .muted,.an-seg-list .muted{flex-basis:100%}
+.an-seg-time{font-variant-numeric:tabular-nums;color:var(--text-muted);white-space:nowrap}
+
+.an-anatomy{display:flex;flex-direction:column;gap:var(--sp-3)}
+.an-strip{position:relative;height:var(--strip-h);border-radius:var(--radius-s);background:var(--surface-muted);overflow:hidden}
+.an-seg{position:absolute;top:0;bottom:0;border-radius:var(--radius-s)}
+.an-dot{display:inline-block;width:var(--dot-size);height:var(--dot-size);border-radius:var(--radius-pill);align-self:center}
+.is-kanca.an-seg,.is-kanca.an-dot{background:var(--role-kanca)}
+.is-baglam.an-seg,.is-baglam.an-dot{background:var(--role-baglam)}
+.is-govde.an-seg,.is-govde.an-dot{background:var(--role-govde)}
+.is-donus.an-seg,.is-donus.an-dot{background:var(--role-donus)}
+.is-kanit.an-seg,.is-kanit.an-dot{background:var(--role-kanit)}
+.is-kapanis.an-seg,.is-kapanis.an-dot{background:var(--role-kapanis)}
+.is-cta.an-seg,.is-cta.an-dot{background:var(--role-cta)}
+.an-ratio{font-size:var(--fs-s);color:var(--text-muted)}
+.an-ratio b{color:var(--text)}
+.an-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-2);margin:0}
+.an-metric{display:flex;flex-direction:column;padding:var(--sp-2) var(--sp-3);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface-faint)}
+.an-metric dt{font-size:var(--fs-xs);color:var(--text-muted)}
+.an-metric dd{margin:0;font-size:var(--fs-l);font-weight:var(--fw-bold)}
+.an-foot{font-size:var(--fs-xs);padding-top:var(--sp-3);border-top:1px solid var(--line-faint)}
+
+.an-pattern{display:flex;flex-direction:column;gap:var(--sp-2)}
+.an-pattern .sub-title{margin-bottom:0}
+.an-pattern-sub{font-size:var(--fs-xs)}
+.an-low{font-size:var(--fs-xs);color:var(--text-muted);font-weight:var(--fw-medium)}
+.an-prows{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--sp-1)}
+.an-prow{border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface)}
+.an-prow.is-health{background:var(--surface-muted);color:var(--text-muted)}
+.an-prow.is-health .an-health-note{padding:0 var(--sp-3) var(--sp-2)}
+.an-prow-btn{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 var(--sp-3);width:100%;min-height:var(--touch-min);padding:var(--sp-2) var(--sp-3);background:none;border:0;text-align:left;font-size:var(--fs-s);color:inherit}
+.an-prow-k{font-weight:var(--fw-bold);font-variant-numeric:tabular-nums}
+.an-prow-avg{grid-column:1 / -1;font-size:var(--fs-xs)}
+.an-prow-posts{list-style:none;margin:0;padding:0 var(--sp-3) var(--sp-2);display:flex;flex-wrap:wrap;gap:0 var(--sp-3)}
+
+@media (max-width:800px){
+  .an-card{top:auto;left:0;width:100%;height:var(--panel-h-full);border-left:0;box-shadow:var(--shadow-sheet)}
+  .an-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .an-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}

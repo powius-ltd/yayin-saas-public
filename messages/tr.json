@@ -1,0 +1,346 @@
+{
+  "app": {
+    "title": "Yayın haritası"
+  },
+  "topbar": {
+    "health": "İş sağlığı",
+    "focus": "Başlamak için <b>Instagram hesabını bağla</b>",
+    "account": "Hesap",
+    "language": "Dil",
+    "signOut": "Çıkış",
+    "focusFetching": "Instagram verisi <b>çekiliyor</b>, birazdan dolar",
+    "focusError": "Instagram bağlantısı <b>yenilenmeli</b>",
+    "focusConnected": "Instagram bağlı. Sıradaki: <b>talep kanalını bağla</b>"
+  },
+  "map": {
+    "aria": "Yayın haritası, bağlantı bekliyor",
+    "hint": "Önce Instagram'ı bağla. Diğer kutular sırayla açılır; öneri ancak bir darboğaz görünce çıkar.",
+    "connect": "Bağla",
+    "soon": "Yakında",
+    "competitorsArrow": "rakipten fikir",
+    "nodes": {
+      "competitors": {
+        "name": "Rakipler",
+        "status": "Birkaç rakip hesap ekleyince fikirler burada çıkar"
+      },
+      "content": {
+        "name": "İçerik (Instagram)",
+        "status": "Instagram hesabını bağla"
+      },
+      "followers": {
+        "name": "Takipçi",
+        "status": "Hesabı bağlayınca dolar"
+      },
+      "sales": {
+        "name": "Satış",
+        "status": "Ödeme aracını bağla"
+      },
+      "request": {
+        "name": "Talep (WhatsApp / e-posta)",
+        "status": "WhatsApp ya da e-posta aracını bağla"
+      }
+    },
+    "state": {
+      "initial": "Kurulmadı",
+      "loading": "Çalışıyor",
+      "success": "Tamam",
+      "error": "Hata"
+    },
+    "followersStatus": {
+      "loading": "Instagram'dan geliyor",
+      "success": "Son 30 gün, net",
+      "error": "Instagram bağlantısı yenilenmeli"
+    },
+    "canvas": {
+      "fit": "Sığdır",
+      "zoomIn": "Yakınlaştır",
+      "zoomOut": "Uzaklaştır",
+      "zoomLevel": "Yakınlaştırma düzeyi",
+      "touchPan": "Tuvali gez",
+      "touchPanOn": "Tuvali gez: açık",
+      "touchHelp": "Sayfa kaydırması açık. Tuvali parmakla gezmek için “Tuvali gez” düğmesine bas.",
+      "bottleneck": "darboğaz",
+      "sample": "Örnek veri",
+      "noData": "veri yok",
+      "arrowAria": "{from} → {to}: {rate}"
+    },
+    "requestArrow": "tık → talep",
+    "next": {
+      "title": "Sıradaki adım",
+      "band": {
+        "connect": "Instagram hesabını bağla",
+        "fetching": "Instagram verisi çekiliyor, birazdan dolar",
+        "error": "Instagram bağlantısını yenile",
+        "connected": "Talep kanalını bağla"
+      },
+      "loss": "En büyük kayıp: {from} → {to}",
+      "short": {
+        "competitors": "Rakipler",
+        "content": "İçerik",
+        "followers": "Takipçi",
+        "request": "Talep",
+        "sales": "Satış"
+      }
+    }
+  },
+  "login": {
+    "title": "Giriş yap",
+    "lead": "E-postana bir giriş linki gönderelim. Şifre yok.",
+    "email": "E-posta",
+    "submit": "Link gönder",
+    "sent": "Link gönderildi. E-postanı kontrol et.",
+    "invalidEmail": "Geçerli bir e-posta yaz.",
+    "sendFailed": "Link gönderilemedi. Biraz sonra yeniden dene.",
+    "linkFailed": "Giriş linki geçersiz ya da süresi dolmuş. Yeni link iste."
+  },
+  "competitors": {
+    "summary": "{n} rakip · {m} öne çıkan gönderi",
+    "add": "Rakip ekle",
+    "title": "Rakipler",
+    "close": "Kapat",
+    "back": "Geri",
+    "listTitle": "Takip edilen hesaplar",
+    "followers": "{n} takipçi",
+    "lastRun": "Son çekim: {date}",
+    "never": "Henüz çekilmedi",
+    "freq": {
+      "daily": "Her gün",
+      "weekly": "Haftada bir",
+      "monthly": "Ayda bir",
+      "auto": "Otomatik"
+    },
+    "freqLabel": "Ne sıklıkla baksın",
+    "fetchNow": "Şimdi çek",
+    "fetching": "Çekiliyor…",
+    "remove": "Kaldır",
+    "removing": "Kaldırılıyor…",
+    "outliersTitle": "Öne çıkan gönderiler · @{name}",
+    "noOutliers": "Henüz öne çıkan gönderi yok.",
+    "notFetchedYet": "Bu hesap henüz çekilmedi; çekilince öne çıkan gönderiler burada görünür.",
+    "times": "{ratio} kat",
+    "likes": "{n} beğeni",
+    "comments": "{n} yorum",
+    "views": "{n} izlenme",
+    "open": "Instagram'da aç",
+    "formTitle": "Rakip ekle",
+    "username": "Instagram kullanıcı adı",
+    "usernameHint": "atolyenova, @atolyenova ya da profil linki",
+    "submit": "Ekle",
+    "adding": "Çekiliyor…",
+    "errors": {
+      "not_business": "Bu hesap herkese açık işletme/üretici hesabı değil.",
+      "not_public": "Bu hesap bulunamadı ya da gizli.",
+      "timeout": "Çekim zaman aşımına uğradı. Biraz sonra yeniden dene.",
+      "busy": "Bu hesap şu an çekiliyor. Biraz sonra bak.",
+      "invalid": "Geçerli bir kullanıcı adı ya da Instagram profil linki yaz.",
+      "limit": "En çok 5 rakip eklenebilir.",
+      "exists": "Bu hesap zaten ekli.",
+      "rate_limited": "Instagram şu an sınırı aştı. Biraz sonra yeniden dene.",
+      "failed": "Çekim başarısız oldu. Biraz sonra yeniden dene.",
+      "auth": "Bu işlem için yetkin yok. Yeniden giriş yap.",
+      "budget": "Bu ayki veri hakkı doldu. Gelecek ay yeniden dene.",
+      "daily": "Bugün için ekleme sınırına ulaştın. Yarın yeniden dene."
+    },
+    "realnessAvg": "Gerçeklik ort. {n}",
+    "realnessLabel": "Gerçeklik",
+    "realnessNote": "Sayıların tutarlılığı, takipçi denetimi değil.",
+    "realnessLow": "{n} ±{d}",
+    "realBand": {
+      "good": "tutarlı",
+      "warn": "dikkat",
+      "bad": "inandırıcı değil"
+    },
+    "flags": {
+      "early": "erken",
+      "low_conf": "düşük güven",
+      "suspicious": "etkileşimi şüpheli",
+      "sales_signal": "satış çağrısı"
+    },
+    "hiddenPosts": "{n} gizlenen gönderi",
+    "showHidden": "Göster",
+    "hideHidden": "Gizle",
+    "tabs": {
+      "aria": "Kutu bölümleri",
+      "mine": "Rakiplerim",
+      "inspiration": "İlham"
+    },
+    "inspirationEmpty": "İlham kaynakları yakında burada listelenecek.",
+    "suggestionTitle": "{n} yeni rakip önerisi var",
+    "suggestionCta": "Önerilere bak",
+    "budget": {
+      "warn": "Bu ayki veri hakkının %80'ine ulaşıldı: yeni öneri kapalı, izleme sürüyor.",
+      "full": "Bu ayki veri hakkı doldu: keşif durdu, izleme sürüyor."
+    },
+    "paused": "İzleme durduruldu: hesap üç kez bulunamadı. Doğruysa Şimdi çek ile yeniden dene."
+  },
+  "content": {
+    "title": "İçerik (Instagram)",
+    "close": "Kapat",
+    "connecting": "Bağlanıyor…",
+    "fetching": "Çekiliyor…",
+    "unit": "izlenme · son 30 gün",
+    "summary": "{n} Reels · {m} öne çıkan",
+    "summaryTitle": "Son 30 gün",
+    "stats": {
+      "views": "İzlenme",
+      "reach": "Erişim",
+      "likes": "Beğeni",
+      "comments": "Yorum",
+      "saves": "Kaydetme",
+      "shares": "Paylaşım",
+      "followers": "Takipçi +/-"
+    },
+    "followerNeeds": "Takipçi verisi için 100 takipçi gerekir",
+    "rateTitle": "İçerik → Takipçi",
+    "rateHow": "Nasıl hesaplandı: son 30 günde net takipçi artışı ÷ günlük erişim toplamı (yaklaşık).",
+    "topTitle": "En iyi 5 gönderi",
+    "noTop": "Henüz öne çıkaracak kadar gönderi yok.",
+    "times": "{ratio} kat",
+    "viewsN": "{n} izlenme",
+    "savesN": "{n} kaydetme",
+    "sharesN": "{n} paylaşım",
+    "open": "Instagram'da aç",
+    "refresh": "Yeniden çek",
+    "refreshing": "Çekiliyor…",
+    "disconnect": "Bağlantıyı kaldır",
+    "confirmRemove": "Evet, kaldır",
+    "removing": "Kaldırılıyor…",
+    "cancel": "Vazgeç",
+    "removeWarn": "Kaldırınca çekilen içerik ve günlük sayılar silinir.",
+    "lastRun": "Son çekim: {date}",
+    "never": "Henüz çekilmedi",
+    "errors": {
+      "unauthorized": "Bağlantı yenilenmeli",
+      "addon_required": "Analitik eklentisi gerekli",
+      "not_configured": "Instagram bağlantısı henüz kurulu değil.",
+      "rate_limited": "Çok sık istendi. Biraz sonra yeniden dene.",
+      "timeout": "Çekim zaman aşımına uğradı. Biraz sonra yeniden dene.",
+      "busy": "Şu an çekiliyor. Biraz sonra bak.",
+      "failed": "Çekim başarısız oldu. Biraz sonra yeniden dene.",
+      "auth": "Bu işlem için yetkin yok. Yeniden giriş yap.",
+      "daily": "Bugün için yenileme sınırına ulaştın. Yarın yeniden dene."
+    }
+  },
+  "profile": {
+    "title": "Başlangıç",
+    "intro": "Instagram hesabını yaz; işletmeni senin için doldurayım. Sonra yalnız ✓ ya da ✎ dersin.",
+    "usernameLabel": "Instagram kullanıcı adın",
+    "usernameHint": "hesabim, @hesabim ya da profil linki",
+    "start": "Başla",
+    "looking": "Hesabına bakıyorum…",
+    "skip": "Şimdilik geç",
+    "draftTag": "taslak",
+    "userTag": "onaylı",
+    "emptyTag": "boş",
+    "confirm": "✓ Doğru",
+    "edit": "✎ Değiştir",
+    "save": "Kaydet",
+    "saving": "Kaydediliyor…",
+    "cancel": "Vazgeç",
+    "emptyValue": "Henüz boş",
+    "fallbackNote": "Hesabından yeterli bilgi çıkaramadım; kartları kendin doldur.",
+    "back": "Haritaya dön",
+    "cards": {
+      "product": "Ne satıyorsun",
+      "audience": "Kime satıyorsun",
+      "price": "Fiyat düzeyi",
+      "channel": "Satış kanalı",
+      "goal": "Hedefin",
+      "competitors": "Rakipler"
+    },
+    "productType": {
+      "one_on_one": "Bire bir",
+      "group_program": "Grup programı",
+      "course": "Kurs",
+      "community": "Topluluk",
+      "consulting": "Danışmanlık"
+    },
+    "productTextLabel": "Kısaca ne sunuyorsun",
+    "audienceLabel": "Kimin için",
+    "healthLabel": "Sağlık alanında",
+    "healthYes": "Sağlık alanı",
+    "healthNo": "Sağlık dışı",
+    "channelNames": {
+      "whatsapp": "WhatsApp",
+      "email": "E-posta",
+      "site": "Site",
+      "dm": "DM"
+    },
+    "channelPrimary": "Ana kanal",
+    "channelSecondary": "İkinci kanal",
+    "noSecond": "Yok",
+    "priceBand": {
+      "0": "Ücretsiz",
+      "1": "Düşük",
+      "2": "Orta",
+      "3": "Yüksek",
+      "4": "Premium"
+    },
+    "followerBand": {
+      "0": "1 bin altı",
+      "1": "1-5 bin",
+      "2": "5-10 bin",
+      "3": "10-50 bin",
+      "4": "50-100 bin",
+      "5": "100 bin üstü"
+    },
+    "salesLabel": "Aylık satış hedefi (adet)",
+    "followerGoalLabel": "Takipçi hedefi",
+    "goalValue": "Ayda {n} satış",
+    "goalBand": "Takipçi: {band}",
+    "candidatesIntro": "Senin gibi ya da ulaşmak istediğin hesaplar. En çok {n} tane seç.",
+    "similar": "Benzer",
+    "target": "Hedef",
+    "why": "Neden",
+    "reason": {
+      "keywords": "{n} ortak anahtar kelime",
+      "hashtags": "ortak hashtag: {terms}",
+      "hashtagsN": "{n} ortak hashtag",
+      "size": "takipçi sayısı seninkinin {ratio} katı",
+      "language": "seninle aynı dilde",
+      "seeds": "{n} kaynaktan çıktı",
+      "activity": "son 30 günde {n} gönderi",
+      "keywordsGeneric": "anahtar kelimeler",
+      "hashtagsGeneric": "hashtag'ler",
+      "sizeGeneric": "takipçi boyutu",
+      "seedsGeneric": "birden çok kaynaktan çıktı",
+      "activityGeneric": "düzenli paylaşıyor"
+    },
+    "addSelected": "Seçilenleri ekle ({n})",
+    "adding": "Ekleniyor…",
+    "reject": "Önerme",
+    "moreSuggestions": "Başka öneriler",
+    "loading": "Aranıyor…",
+    "openProfile": "Instagram'da aç",
+    "noCandidates": "Şimdilik öneri yok. Rakipleri haritadaki kutudan elle de ekleyebilirsin.",
+    "budgetNote": "Bu ayki öneri hakkın doldu; mevcut rakipler izlenmeye devam ediyor.",
+    "limitReached": "5 rakip doldu.",
+    "quality": "Öneri kalitesi",
+    "qualityValue": "Öneri kalitesi %{n}",
+    "qualityHint": "+{n} için: {field}",
+    "qualityBand": {
+      "generic": "Genel öneriler",
+      "personal": "Kişisel öneriler",
+      "full": "Tam kişisel öneriler"
+    },
+    "qualityFields": {
+      "account": "hesap",
+      "product": "ne sattığın",
+      "audience": "kime sattığın",
+      "price": "fiyat",
+      "channel": "kanal",
+      "goal": "hedef",
+      "competitors": "rakipler"
+    },
+    "chipAria": "Profilini tamamla",
+    "errors": {
+      "auth": "Bu işlem için yetkin yok. Yeniden giriş yap.",
+      "invalid": "Değer geçersiz. Kontrol edip yeniden dene.",
+      "no_profile": "Önce hesabını yaz.",
+      "limit": "En çok 5 rakip olabilir.",
+      "budget": "Bu ayki öneri hakkın doldu.",
+      "failed": "İşlem başarısız oldu. Biraz sonra yeniden dene.",
+      "daily": "Bugün için ekleme sınırına ulaştın. Yarın yeniden dene."
+    }
+  }
+}

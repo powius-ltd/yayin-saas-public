@@ -1,0 +1,282 @@
+{
+  "request": "Analyze this video",
+  "requesting": "Queuing…",
+  "retry": "Try again",
+  "openCard": "Open card",
+  "status": {
+    "queued": "Queued",
+    "running": "Analyzing",
+    "done": "Ready",
+    "partial": "Ready · partial",
+    "failed": "Failed",
+    "skipped_quota": "Quota reached"
+  },
+  "quotaFull": "This month's video analysis allowance is used up; it renews at the start of the month.",
+  "errors": {
+    "auth": "You don't have access to this post.",
+    "daily": "Today's analysis request limit is reached; try again tomorrow.",
+    "not_found": "Post not found.",
+    "unsupported": "Only Reels and carousels can be analyzed.",
+    "no_shortcode": "The post has no link, so it can't be analyzed.",
+    "failed": "The request could not be sent; try again."
+  },
+  "cardTitle": "Video description",
+  "close": "Close",
+  "sourceKind": {
+    "competitor": "competitor video",
+    "own": "your video"
+  },
+  "source": {
+    "olcum": "measured",
+    "model": "AI",
+    "karma": "measured + AI",
+    "olcumLong": "measured (ffmpeg, Instagram data)",
+    "modelLong": "AI observation, may be wrong",
+    "karmaLong": "timing measured, label is an AI observation"
+  },
+  "partial": "The video could not be downloaded; this card uses only the cover and caption.",
+  "riskLabel": "Flagged element",
+  "healthNote": "This element can't be used by health accounts (Turkish Advertising Reg. art. 5/1, 7).",
+  "foot": "A description, not a score or a prediction. Model observations may be wrong.",
+  "metrics": {
+    "views": "Views",
+    "reach": "Reach",
+    "saves": "Saves",
+    "shares": "Shares"
+  },
+  "section": {
+    "idea": "Angle and concept",
+    "hook": "Hook (first seconds)",
+    "anatomy": "Anatomy",
+    "audio": "Audio",
+    "text": "On-screen text",
+    "structure": "Structure",
+    "cta": "Call to action"
+  },
+  "scenesN": "Scenes ({n})",
+  "slidesN": "Slides ({n})",
+  "slideN": "Slide {n}",
+  "f": {
+    "aci": "Angle",
+    "konsept": "Concept",
+    "ekranYazisi": "On-screen text",
+    "gorunen": "Shot",
+    "tip": "Hook type",
+    "ilkKare": "First frame",
+    "sure": "Hook length",
+    "konusan": "Speaker",
+    "sesTipi": "Voice",
+    "hiz": "Speaking pace",
+    "sessizlik": "Silence share",
+    "lufs": "Loudness",
+    "muzik": "Music",
+    "efektler": "Sound effects",
+    "yaziVar": "Text on screen",
+    "stil": "Style",
+    "konum": "Position",
+    "altyazi": "Captions",
+    "oran": "Share of time with text",
+    "sablon": "Template",
+    "madde": "Item count",
+    "dongu": "Loop (end returns to start)",
+    "aciklamaCta": "Call in caption"
+  },
+  "anatomy": {
+    "value": "Value share",
+    "sales": "Sales share"
+  },
+  "sec": "{n} s",
+  "range": "{a}–{b} s",
+  "perMinSyl": "{n} syllables/min",
+  "perMinWord": "{n} words/min",
+  "lufsN": "{n} LUFS",
+  "yes": "yes",
+  "no": "no",
+  "unknown": "unknown",
+  "trend": "trending audio",
+  "noCta": "No call to action seen.",
+  "pattern": {
+    "title": {
+      "competitor": "Your competitors' top posts",
+      "own": "Your top posts"
+    },
+    "sub": "Frequent in descriptions of top posts · count across {n} posts; not cause and effect",
+    "tabsAria": "Format",
+    "kOfN": "{k}/{n}",
+    "avgSec": "avg. {n} s",
+    "avgItems": "avg. {n} items",
+    "lowSample": "small sample (n={n})",
+    "none": "No element appears in at least 2 posts.",
+    "empty": {
+      "competitor": "No top competitor video analyzed yet. Press \"Analyze this video\" on a standout post.",
+      "own": "None of your top videos analyzed yet. Press \"Analyze this video\" on one of your best posts."
+    },
+    "healthNote": "Can't be used by health accounts (Turkish Advertising Reg. art. 5/1, 7).",
+    "openPost": "{code} card",
+    "oge": {
+      "kanca_tip": "Hook",
+      "ilk_kare": "First frame",
+      "yapi_sablon": "Structure",
+      "cta_tur": "Call",
+      "yazi_stil": "Text style",
+      "altyazi": "Captions",
+      "muzik_tur": "Music",
+      "ses_tipi": "Voice",
+      "ses_hiz": "Speaking pace",
+      "kaydir_isareti": "Swipe cue",
+      "yapi_dongu": "Loop",
+      "risk": "Flag"
+    }
+  },
+  "enum": {
+    "bicim": {
+      "reels": "Reels",
+      "carousel": "Carousel"
+    },
+    "kanca_tip": {
+      "soru": "question",
+      "iddia": "claim",
+      "rakam": "number",
+      "hikaye": "story",
+      "zit_gorus": "contrarian",
+      "merak": "curiosity",
+      "demo": "demo",
+      "vaat": "promise",
+      "diger": "other"
+    },
+    "ilk_kare": {
+      "yuz": "face",
+      "yazi": "text",
+      "ekran": "screen",
+      "nesne": "object",
+      "mekan": "place"
+    },
+    "cekim": {
+      "yuz_konusma": "face, talking",
+      "ekran_kaydi": "screen recording",
+      "b_roll": "b-roll",
+      "yazi_uzeri": "text over",
+      "urun": "product",
+      "animasyon": "animation",
+      "diger": "other"
+    },
+    "kamera": {
+      "sabit": "static",
+      "el": "handheld",
+      "zoom": "zoom",
+      "pan": "pan",
+      "diger": "other"
+    },
+    "gecis": {
+      "kesme": "cut",
+      "flas": "flash",
+      "kaydirma": "swipe",
+      "zoom_gecis": "zoom transition",
+      "yok": "no transition"
+    },
+    "efekt": {
+      "metin_animasyon": "text animation",
+      "emoji": "emoji",
+      "ses_dalgasi": "sound wave",
+      "filtre": "filter",
+      "renk_gecisi": "black-and-white to color"
+    },
+    "ses_tipi": {
+      "kadin": "female",
+      "erkek": "male",
+      "birden_cok": "several",
+      "belirsiz": "unclear",
+      "yok": "none"
+    },
+    "ses_hiz": {
+      "yavas": "slow",
+      "orta": "medium",
+      "hizli": "fast"
+    },
+    "muzik_tur": {
+      "pop": "pop",
+      "elektronik": "electronic",
+      "lofi": "lo-fi",
+      "dramatik": "dramatic",
+      "akustik": "acoustic",
+      "diger": "other"
+    },
+    "ses_efekt": {
+      "whoosh": "whoosh",
+      "pop": "pop",
+      "kahkaha": "laughter",
+      "diger": "other"
+    },
+    "yazi_stil": {
+      "kutulu_kalin": "boxed bold",
+      "duz": "plain",
+      "el": "handwritten",
+      "neon": "neon",
+      "diger": "other"
+    },
+    "yazi_konum": {
+      "ust": "top",
+      "orta": "middle",
+      "alt": "bottom"
+    },
+    "altyazi": {
+      "yok": "none",
+      "duz": "plain",
+      "vurgulu_kelime": "highlighted word"
+    },
+    "yapi_sablon": {
+      "liste": "list",
+      "hikaye": "story",
+      "egitim_adim": "step by step",
+      "once_sonra": "before-after",
+      "pov": "POV",
+      "mit_gercek": "myth-fact",
+      "soru_cevap": "Q&A",
+      "diger": "other"
+    },
+    "cta_tur": {
+      "yorum_kelime": "comment a keyword",
+      "link_bio": "link in bio",
+      "dm": "DM",
+      "kaydet": "save",
+      "paylas": "share",
+      "takip": "follow",
+      "satin_al": "buy",
+      "urun_gosterimi": "product shown (no pitch)"
+    },
+    "cta_yer": {
+      "ekran": "on screen",
+      "soz": "spoken",
+      "ikisi": "on screen and spoken"
+    },
+    "slayt_tip": {
+      "kapak": "cover",
+      "madde": "item",
+      "gorsel": "image",
+      "cta": "call",
+      "diger": "other"
+    },
+    "rol": {
+      "kanca": "Hook",
+      "baglam": "Context",
+      "govde": "Body",
+      "donus": "Turn",
+      "kanit": "Proof",
+      "kapanis": "Close",
+      "cta": "Call"
+    },
+    "risk": {
+      "once_sonra": "before-after",
+      "danisan_yorumu": "client testimonial",
+      "indirim": "discount",
+      "tibbi_iddia": "medical claim",
+      "sponsorlu": "sponsored"
+    },
+    "kaydir_isareti": {
+      "var": "yes"
+    },
+    "yapi_dongu": {
+      "var": "yes"
+    }
+  }
+}

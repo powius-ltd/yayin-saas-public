@@ -1,0 +1,282 @@
+{
+  "request": "Bu videoyu analiz et",
+  "requesting": "Sıraya alınıyor…",
+  "retry": "Yeniden dene",
+  "openCard": "Kartı aç",
+  "status": {
+    "queued": "Sırada",
+    "running": "İnceleniyor",
+    "done": "Hazır",
+    "partial": "Hazır · kısmi",
+    "failed": "Başarısız",
+    "skipped_quota": "Kota doldu"
+  },
+  "quotaFull": "Bu ayın video analizi hakkı doldu; ay başında yenilenir.",
+  "errors": {
+    "auth": "Bu gönderiye erişimin yok.",
+    "daily": "Bugünlük analiz isteği sınırı doldu; yarın yeniden dene.",
+    "not_found": "Gönderi bulunamadı.",
+    "unsupported": "Yalnız Reels ve karuseller incelenebilir.",
+    "no_shortcode": "Gönderinin bağlantısı yok; incelenemez.",
+    "failed": "İstek gönderilemedi; yeniden dene."
+  },
+  "cardTitle": "Video betimi",
+  "close": "Kapat",
+  "sourceKind": {
+    "competitor": "rakip videosu",
+    "own": "senin videon"
+  },
+  "source": {
+    "olcum": "ölçüm",
+    "model": "YZ",
+    "karma": "ölçüm + YZ",
+    "olcumLong": "ölçüldü (ffmpeg, Instagram verisi)",
+    "modelLong": "YZ gözlemi, hatalı olabilir",
+    "karmaLong": "zaman ölçüldü, etiket YZ gözlemi"
+  },
+  "partial": "Video indirilemedi; kart yalnız kapak ve açıklamadan.",
+  "riskLabel": "İşaretlenen öğe",
+  "healthNote": "Bu öğe sağlık hesaplarında kullanılamaz (Tanıtım Yön. md. 5/1, 7).",
+  "foot": "Betimdir; puan ya da tahmin değil. Model gözlemleri hatalı olabilir.",
+  "metrics": {
+    "views": "İzlenme",
+    "reach": "Erişim",
+    "saves": "Kaydetme",
+    "shares": "Paylaşım"
+  },
+  "section": {
+    "idea": "Açı ve konsept",
+    "hook": "Kanca (ilk saniyeler)",
+    "anatomy": "Anatomi",
+    "audio": "Ses",
+    "text": "Ekran yazısı",
+    "structure": "Yapı",
+    "cta": "Çağrı (CTA)"
+  },
+  "scenesN": "Sahneler ({n})",
+  "slidesN": "Slaytlar ({n})",
+  "slideN": "{n}. slayt",
+  "f": {
+    "aci": "Açı",
+    "konsept": "Konsept",
+    "ekranYazisi": "Ekran yazısı",
+    "gorunen": "Çekim",
+    "tip": "Kanca tipi",
+    "ilkKare": "İlk kare",
+    "sure": "Kanca süresi",
+    "konusan": "Konuşan var",
+    "sesTipi": "Ses",
+    "hiz": "Konuşma hızı",
+    "sessizlik": "Sessizlik payı",
+    "lufs": "Ses seviyesi",
+    "muzik": "Müzik",
+    "efektler": "Ses efektleri",
+    "yaziVar": "Ekranda yazı",
+    "stil": "Stil",
+    "konum": "Konum",
+    "altyazi": "Altyazı",
+    "oran": "Yazılı süre payı",
+    "sablon": "Şablon",
+    "madde": "Madde sayısı",
+    "dongu": "Döngü (son başa bağlanıyor)",
+    "aciklamaCta": "Açıklamada çağrı"
+  },
+  "anatomy": {
+    "value": "Değer payı",
+    "sales": "Satış payı"
+  },
+  "sec": "{n} sn",
+  "range": "{a}–{b} sn",
+  "perMinSyl": "{n} hece/dk",
+  "perMinWord": "{n} kelime/dk",
+  "lufsN": "{n} LUFS",
+  "yes": "var",
+  "no": "yok",
+  "unknown": "bilinmiyor",
+  "trend": "akım sesi",
+  "noCta": "Çağrı görülmedi.",
+  "pattern": {
+    "title": {
+      "competitor": "Rakiplerinin tutanları",
+      "own": "Senin tutanların"
+    },
+    "sub": "Tutanların betimlerinde sık geçenler · {n} gönderide sayım; neden-sonuç değil",
+    "tabsAria": "Biçim",
+    "kOfN": "{k}/{n}",
+    "avgSec": "ort. {n} sn",
+    "avgItems": "ort. {n} madde",
+    "lowSample": "az örnek (n={n})",
+    "none": "En az 2 gönderide geçen öğe yok.",
+    "empty": {
+      "competitor": "Henüz incelenen tutan rakip videosu yok. Öne çıkan bir gönderide \"Bu videoyu analiz et\"e bas.",
+      "own": "Henüz incelenen tutan videon yok. En iyi gönderilerinde \"Bu videoyu analiz et\"e bas."
+    },
+    "healthNote": "Sağlık hesaplarında kullanılamaz (Tanıtım Yön. md. 5/1, 7).",
+    "openPost": "{code} kartı",
+    "oge": {
+      "kanca_tip": "Kanca",
+      "ilk_kare": "İlk kare",
+      "yapi_sablon": "Yapı",
+      "cta_tur": "Çağrı",
+      "yazi_stil": "Yazı stili",
+      "altyazi": "Altyazı",
+      "muzik_tur": "Müzik",
+      "ses_tipi": "Ses",
+      "ses_hiz": "Konuşma hızı",
+      "kaydir_isareti": "Kaydır işareti",
+      "yapi_dongu": "Döngü",
+      "risk": "İşaret"
+    }
+  },
+  "enum": {
+    "bicim": {
+      "reels": "Reels",
+      "carousel": "Karusel"
+    },
+    "kanca_tip": {
+      "soru": "soru",
+      "iddia": "iddia",
+      "rakam": "rakam",
+      "hikaye": "hikâye",
+      "zit_gorus": "zıt görüş",
+      "merak": "merak",
+      "demo": "gösterim",
+      "vaat": "vaat",
+      "diger": "diğer"
+    },
+    "ilk_kare": {
+      "yuz": "yüz",
+      "yazi": "yazı",
+      "ekran": "ekran",
+      "nesne": "nesne",
+      "mekan": "mekân"
+    },
+    "cekim": {
+      "yuz_konusma": "yüz, konuşma",
+      "ekran_kaydi": "ekran kaydı",
+      "b_roll": "ara görüntü",
+      "yazi_uzeri": "yazı üstü",
+      "urun": "ürün",
+      "animasyon": "animasyon",
+      "diger": "diğer"
+    },
+    "kamera": {
+      "sabit": "sabit",
+      "el": "elde",
+      "zoom": "yakınlaşma",
+      "pan": "pan",
+      "diger": "diğer"
+    },
+    "gecis": {
+      "kesme": "kesme",
+      "flas": "flaş",
+      "kaydirma": "kaydırma",
+      "zoom_gecis": "zoom geçişi",
+      "yok": "geçiş yok"
+    },
+    "efekt": {
+      "metin_animasyon": "metin animasyonu",
+      "emoji": "emoji",
+      "ses_dalgasi": "ses dalgası",
+      "filtre": "filtre",
+      "renk_gecisi": "siyah-beyazdan renge"
+    },
+    "ses_tipi": {
+      "kadin": "kadın",
+      "erkek": "erkek",
+      "birden_cok": "birden çok",
+      "belirsiz": "belirsiz",
+      "yok": "yok"
+    },
+    "ses_hiz": {
+      "yavas": "yavaş",
+      "orta": "orta",
+      "hizli": "hızlı"
+    },
+    "muzik_tur": {
+      "pop": "pop",
+      "elektronik": "elektronik",
+      "lofi": "lo-fi",
+      "dramatik": "dramatik",
+      "akustik": "akustik",
+      "diger": "diğer"
+    },
+    "ses_efekt": {
+      "whoosh": "vınlama",
+      "pop": "pıt",
+      "kahkaha": "kahkaha",
+      "diger": "diğer"
+    },
+    "yazi_stil": {
+      "kutulu_kalin": "kutulu kalın",
+      "duz": "düz",
+      "el": "el yazısı",
+      "neon": "neon",
+      "diger": "diğer"
+    },
+    "yazi_konum": {
+      "ust": "üst",
+      "orta": "orta",
+      "alt": "alt"
+    },
+    "altyazi": {
+      "yok": "yok",
+      "duz": "düz",
+      "vurgulu_kelime": "vurgulu kelime"
+    },
+    "yapi_sablon": {
+      "liste": "liste",
+      "hikaye": "hikâye",
+      "egitim_adim": "adım adım",
+      "once_sonra": "önce-sonra",
+      "pov": "POV",
+      "mit_gercek": "mit-gerçek",
+      "soru_cevap": "soru-cevap",
+      "diger": "diğer"
+    },
+    "cta_tur": {
+      "yorum_kelime": "yoruma kelime yaz",
+      "link_bio": "profildeki bağlantı",
+      "dm": "DM",
+      "kaydet": "kaydet",
+      "paylas": "paylaş",
+      "takip": "takip et",
+      "satin_al": "satın al",
+      "urun_gosterimi": "ürün gösterimi (söz yok)"
+    },
+    "cta_yer": {
+      "ekran": "ekranda",
+      "soz": "sözle",
+      "ikisi": "ekranda ve sözle"
+    },
+    "slayt_tip": {
+      "kapak": "kapak",
+      "madde": "madde",
+      "gorsel": "görsel",
+      "cta": "çağrı",
+      "diger": "diğer"
+    },
+    "rol": {
+      "kanca": "Kanca",
+      "baglam": "Bağlam",
+      "govde": "Gövde",
+      "donus": "Dönüş",
+      "kanit": "Kanıt",
+      "kapanis": "Kapanış",
+      "cta": "Çağrı"
+    },
+    "risk": {
+      "once_sonra": "önce-sonra",
+      "danisan_yorumu": "danışan yorumu",
+      "indirim": "indirim",
+      "tibbi_iddia": "tıbbi iddia",
+      "sponsorlu": "sponsorlu"
+    },
+    "kaydir_isareti": {
+      "var": "var"
+    },
+    "yapi_dongu": {
+      "var": "var"
+    }
+  }
+}

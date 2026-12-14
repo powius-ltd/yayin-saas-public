@@ -1,0 +1,202 @@
+{
+  "inputUrl": "https://www.instagram.com/wellness.studio.tr",
+  "id": "1000004",
+  "profilePicUrl": "https://example.invalid/pp/wellness.studio.tr.jpg",
+  "private": false,
+  "username": "wellness.studio.tr",
+  "fullName": "Wellness Studio",
+  "biography": "Sağlıklı yaşam stüdyosu, beslenme ve koçluk programları.",
+  "externalUrl": "https://wellnessstudio.example",
+  "followersCount": 52000,
+  "followsCount": 610,
+  "postsCount": 1200,
+  "verified": false,
+  "isBusinessAccount": true,
+  "businessCategoryName": "Health/Beauty",
+  "latestPosts": [
+    {
+      "id": "4000",
+      "shortCode": "wel400x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/wel400x/",
+      "caption": "Bu hafta danışanlarımla öğrendiklerim, kaydet #beslenme #wellness",
+      "hashtags": [
+        "beslenme",
+        "wellness"
+      ],
+      "timestamp": "2026-11-22T08:00:00.000Z",
+      "likesCount": 1211,
+      "commentsCount": 36
+    },
+    {
+      "id": "4001",
+      "shortCode": "wel401x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/wel401x/",
+      "caption": "Kahvaltıda en sık yapılan hata ve çözümü #wellness #saglikliyasam",
+      "hashtags": [
+        "wellness",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-19T09:00:00.000Z",
+      "likesCount": 1368,
+      "commentsCount": 43,
+      "productType": "clips",
+      "videoDuration": 31.0,
+      "videoViewCount": 20572,
+      "videoPlayCount": 25715
+    },
+    {
+      "id": "4002",
+      "shortCode": "wel402x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/wel402x/",
+      "caption": "12 haftalık grup programı için başvurular açık, DM'e yaz #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-17T10:00:00.000Z",
+      "likesCount": 5600,
+      "commentsCount": 280
+    },
+    {
+      "id": "4003",
+      "shortCode": "wel403x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/wel403x/",
+      "caption": "Tabağını nasıl dengelersin, adım adım #beslenme #wellness",
+      "hashtags": [
+        "beslenme",
+        "wellness"
+      ],
+      "timestamp": "2026-11-14T11:00:00.000Z",
+      "likesCount": 1764,
+      "commentsCount": 81
+    },
+    {
+      "id": "4004",
+      "shortCode": "wel404x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/wel404x/",
+      "caption": "Soru cevap: akşam yemeği saat kaçta olmalı #wellness #saglikliyasam",
+      "hashtags": [
+        "wellness",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-11T12:00:00.000Z",
+      "likesCount": 1197,
+      "commentsCount": 48,
+      "productType": "clips",
+      "videoDuration": 34.0,
+      "videoViewCount": 20416,
+      "videoPlayCount": 25520
+    },
+    {
+      "id": "4005",
+      "shortCode": "wel405x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/wel405x/",
+      "caption": "Danışan hikayesi: 8 kilo, sıfır diyet listesi #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-08T13:00:00.000Z",
+      "likesCount": 1149,
+      "commentsCount": 35
+    },
+    {
+      "id": "4006",
+      "shortCode": "wel406x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/wel406x/",
+      "caption": "Alışveriş listem, link bio'da #beslenme #wellness",
+      "hashtags": [
+        "beslenme",
+        "wellness"
+      ],
+      "timestamp": "2026-11-05T14:00:00.000Z",
+      "likesCount": 1190,
+      "commentsCount": 59
+    },
+    {
+      "id": "4007",
+      "shortCode": "wel407x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/wel407x/",
+      "caption": "Uyku ve kilo ilişkisi için kısa not #wellness #saglikliyasam",
+      "hashtags": [
+        "wellness",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-02T15:00:00.000Z",
+      "likesCount": 1792,
+      "commentsCount": 84,
+      "productType": "clips",
+      "videoDuration": 37.0,
+      "videoViewCount": 39574,
+      "videoPlayCount": 49468
+    },
+    {
+      "id": "4008",
+      "shortCode": "wel408x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/wel408x/",
+      "caption": "Online koçluk nasıl işliyor, merak edenlere #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-10-30T16:00:00.000Z",
+      "likesCount": 1169,
+      "commentsCount": 41
+    },
+    {
+      "id": "4009",
+      "shortCode": "wel409x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/wel409x/",
+      "caption": "Sağlıklı atıştırmalık fikirleri #beslenme #wellness",
+      "hashtags": [
+        "beslenme",
+        "wellness"
+      ],
+      "timestamp": "2026-10-27T17:00:00.000Z",
+      "likesCount": 1594,
+      "commentsCount": 72,
+      "productType": "clips",
+      "videoDuration": 39.0,
+      "videoViewCount": 36031,
+      "videoPlayCount": 45039
+    },
+    {
+      "id": "4010",
+      "shortCode": "wel410x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/wel410x/",
+      "caption": "Haftalık plan şablonu, yorumlara plan yaz #wellness #saglikliyasam",
+      "hashtags": [
+        "wellness",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-10-24T08:00:00.000Z",
+      "likesCount": 1842,
+      "commentsCount": 55
+    },
+    {
+      "id": "4011",
+      "shortCode": "wel411x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/wel411x/",
+      "caption": "Bu ayın hedefi: düzenli öğün #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-10-21T09:00:00.000Z",
+      "likesCount": 1573,
+      "commentsCount": 69
+    }
+  ]
+}

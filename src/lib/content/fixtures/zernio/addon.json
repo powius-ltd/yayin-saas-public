@@ -1,0 +1,12 @@
+{
+  "_reference_date": "2026-11-22",
+  "account": {
+    "accountId": "acc_addon",
+    "username": "eklentisiz_demo",
+    "followersCount": 640
+  },
+  "error": {
+    "status": 402,
+    "code": "analytics_addon_required"
+  }
+}

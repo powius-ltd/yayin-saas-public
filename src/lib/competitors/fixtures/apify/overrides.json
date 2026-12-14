@@ -1,0 +1,72 @@
+{
+  "koc.ayse": {
+    "biography": "Beslenme koçu, bire bir danışmanlık.",
+    "followersCount": 4200,
+    "followsCount": 300,
+    "postsCount": 250,
+    "hashtags": [
+      "beslenme",
+      "kocluk"
+    ],
+    "externalUrl": "https://kocayse.example"
+  },
+  "beslenme.notlari": {
+    "biography": "Günlük beslenme notları ve tarifler.",
+    "followersCount": 6100,
+    "followsCount": 300,
+    "postsCount": 250,
+    "hashtags": [
+      "beslenme",
+      "tarif"
+    ],
+    "externalUrl": "https://beslenmenotlari.example"
+  },
+  "saglikli.mutfak.tr": {
+    "biography": "Sağlıklı mutfak, pratik beslenme fikirleri.",
+    "followersCount": 9800,
+    "followsCount": 300,
+    "postsCount": 250,
+    "hashtags": [
+      "beslenme",
+      "saglikliyasam"
+    ],
+    "externalUrl": "https://sagliklimutfaktr.example"
+  },
+  "fit.rutin": {
+    "biography": "Fit rutinler, spor ve beslenme koçluğu.",
+    "followersCount": 12000,
+    "followsCount": 300,
+    "postsCount": 250,
+    "hashtags": [
+      "fit",
+      "beslenme",
+      "kocluk"
+    ],
+    "externalUrl": "https://fitrutin.example"
+  },
+  "yasam.kocu.mert": {
+    "biography": "Yaşam koçu. Grup programı ve bire bir seans.",
+    "followersCount": 7300,
+    "followsCount": 300,
+    "postsCount": 250,
+    "hashtags": [
+      "kocluk",
+      "yasam"
+    ],
+    "externalUrl": "https://yasamkocumert.example"
+  },
+  "diyet.gunlugu": {
+    "biography": "Diyet günlüğüm: danışan sonuçları ve beslenme.",
+    "followersCount": 14500,
+    "followsCount": 300,
+    "postsCount": 250,
+    "hashtags": [
+      "diyet",
+      "beslenme"
+    ],
+    "externalUrl": "https://diyetgunlugu.example"
+  },
+  "kisisel.deniz": {
+    "followersCount": 1280
+  }
+}

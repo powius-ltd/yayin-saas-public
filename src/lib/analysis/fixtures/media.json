@@ -1,0 +1,997 @@
+{
+ "_not": "Demo hesapların video/karusel gönderileri için sahne/ses tarifi ve model etiketleri (sahte mod). Hepsi kurgu; gerçek veri değil.",
+ "varsayilan_reels": {
+  "bicim": "reels",
+  "duration": 8,
+  "cuts": [
+   2.0,
+   4.5
+  ],
+  "silence": [
+   5.5,
+   6.5
+  ],
+  "audio": true,
+  "apify": {
+   "uses_original_audio": false,
+   "audio_id": null
+  },
+  "model": {
+   "kanca": {
+    "sure_sn": 1.5,
+    "gorunen": "Koç kameraya bakıyor",
+    "soylenen": "Bunu biliyor muydun?",
+    "ekran_yazisi": "BİLİYOR MUYDUN",
+    "tip": "soru",
+    "ilk_kare": "yuz"
+   },
+   "ses": {
+    "konusan_var": true,
+    "ses_tipi": "kadin",
+    "kel_dk": 150,
+    "muzik": {
+     "var": true,
+     "tur": "lofi"
+    },
+    "efektler": [
+     "pop"
+    ]
+   },
+   "yazi": {
+    "var": true,
+    "oran": 0.4,
+    "stil": "kutulu_kalin",
+    "konum": "alt",
+    "altyazi": "vurgulu_kelime"
+   },
+   "yapi": {
+    "sablon": "liste",
+    "madde_sayisi": 3,
+    "dongu": false
+   },
+   "cta": [
+    {
+     "tur": "kaydet",
+     "sn": 7,
+     "yer": "soz"
+    }
+   ],
+   "risk": [],
+   "sahne_etiketleri": [
+    {
+     "cekim": "yuz_konusma",
+     "kamera": "sabit",
+     "gecis": "kesme",
+     "efekt": [
+      "metin_animasyon"
+     ],
+     "ozet": "Koç kameraya konuşuyor"
+    },
+    {
+     "cekim": "b_roll",
+     "kamera": "el",
+     "gecis": "kesme",
+     "efekt": [],
+     "ozet": "Tabakta yemek görüntüsü"
+    },
+    {
+     "cekim": "yazi_uzeri",
+     "kamera": "sabit",
+     "gecis": "flas",
+     "efekt": [
+      "emoji"
+     ],
+     "ozet": "Liste maddeleri yazıyla"
+    },
+    {
+     "cekim": "yuz_konusma",
+     "kamera": "zoom",
+     "gecis": "zoom_gecis",
+     "efekt": [],
+     "ozet": "Kapanış cümlesi"
+    }
+   ]
+  }
+ },
+ "varsayilan_carousel": {
+  "bicim": "carousel",
+  "slayt_sayisi": 3,
+  "apify": {
+   "slayt_sayisi": 3
+  },
+  "model": {
+   "kanca": {
+    "sure_sn": null,
+    "gorunen": null,
+    "soylenen": null,
+    "ekran_yazisi": null,
+    "tip": null,
+    "ilk_kare": null
+   },
+   "karusel": {
+    "kaydir_isareti": true,
+    "slaytlar": [
+     {
+      "tip": "kapak",
+      "metin": "5 hata",
+      "kelime": 2,
+      "ozet": "Kapak başlığı"
+     },
+     {
+      "tip": "madde",
+      "metin": "Hata 1: öğün atlamak",
+      "kelime": 4,
+      "ozet": "Birinci madde"
+     },
+     {
+      "tip": "cta",
+      "metin": "Kaydet",
+      "kelime": 1,
+      "ozet": "Kaydetmeye çağrı"
+     }
+    ]
+   },
+   "yapi": {
+    "sablon": "liste",
+    "madde_sayisi": 5,
+    "dongu": null
+   },
+   "yazi": {
+    "var": true,
+    "oran": 0.8,
+    "stil": "duz",
+    "konum": "orta",
+    "altyazi": "yok"
+   },
+   "cta": [
+    {
+     "tur": "kaydet",
+     "sn": null,
+     "yer": "ekran"
+    }
+   ],
+   "risk": [],
+   "sahne_etiketleri": []
+  }
+ },
+ "gonderiler": {
+  "bes501x": {
+   "bicim": "reels",
+   "duration": 12,
+   "cuts": [
+    1.4,
+    3.8,
+    7.0
+   ],
+   "silence": [
+    8,
+    9
+   ],
+   "audio": true,
+   "apify": {
+    "uses_original_audio": false,
+    "audio_id": "aud_bes501"
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": 1.5,
+     "gorunen": "Tabakta üç yemek",
+     "soylenen": "3 öğünde 500 kalori kazan",
+     "ekran_yazisi": "3 ÖĞÜN",
+     "tip": "rakam",
+     "ilk_kare": "nesne"
+    },
+    "ses": {
+     "konusan_var": true,
+     "ses_tipi": "kadin",
+     "kel_dk": 150,
+     "muzik": {
+      "var": true,
+      "tur": "pop"
+     },
+     "efektler": [
+      "pop"
+     ]
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.4,
+     "stil": "kutulu_kalin",
+     "konum": "alt",
+     "altyazi": "vurgulu_kelime"
+    },
+    "yapi": {
+     "sablon": "liste",
+     "madde_sayisi": 3,
+     "dongu": false
+    },
+    "cta": [
+     {
+      "tur": "yorum_kelime",
+      "sn": 11,
+      "yer": "ikisi"
+     }
+    ],
+    "risk": [],
+    "sahne_etiketleri": [
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "sabit",
+      "gecis": "kesme",
+      "efekt": [
+       "metin_animasyon"
+      ],
+      "ozet": "Koç kameraya konuşuyor"
+     },
+     {
+      "cekim": "b_roll",
+      "kamera": "el",
+      "gecis": "kesme",
+      "efekt": [],
+      "ozet": "Tabakta yemek görüntüsü"
+     },
+     {
+      "cekim": "yazi_uzeri",
+      "kamera": "sabit",
+      "gecis": "flas",
+      "efekt": [
+       "emoji"
+      ],
+      "ozet": "Liste maddeleri yazıyla"
+     },
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "zoom",
+      "gecis": "zoom_gecis",
+      "efekt": [],
+      "ozet": "Kapanış cümlesi"
+     }
+    ]
+   }
+  },
+  "bes507x": {
+   "bicim": "reels",
+   "duration": 15,
+   "cuts": [
+    1.0,
+    3.0,
+    6.0,
+    10.0
+   ],
+   "silence": null,
+   "audio": true,
+   "apify": {
+    "uses_original_audio": true,
+    "audio_id": null
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": 1.5,
+     "gorunen": "Koç mutfakta",
+     "soylenen": "Diyet listesi işe yaramaz",
+     "ekran_yazisi": "DİYET LİSTESİ",
+     "tip": "iddia",
+     "ilk_kare": "yuz"
+    },
+    "ses": {
+     "konusan_var": true,
+     "ses_tipi": "kadin",
+     "kel_dk": 150,
+     "muzik": {
+      "var": true,
+      "tur": "elektronik"
+     },
+     "efektler": [
+      "pop"
+     ]
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.4,
+     "stil": "kutulu_kalin",
+     "konum": "alt",
+     "altyazi": "vurgulu_kelime"
+    },
+    "yapi": {
+     "sablon": "mit_gercek",
+     "madde_sayisi": 2,
+     "dongu": false
+    },
+    "cta": [
+     {
+      "tur": "dm",
+      "sn": 14,
+      "yer": "soz"
+     }
+    ],
+    "risk": [
+     "danisan_yorumu"
+    ],
+    "sahne_etiketleri": [
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "sabit",
+      "gecis": "kesme",
+      "efekt": [
+       "metin_animasyon"
+      ],
+      "ozet": "Koç kameraya konuşuyor"
+     },
+     {
+      "cekim": "b_roll",
+      "kamera": "el",
+      "gecis": "kesme",
+      "efekt": [],
+      "ozet": "Tabakta yemek görüntüsü"
+     },
+     {
+      "cekim": "yazi_uzeri",
+      "kamera": "sabit",
+      "gecis": "flas",
+      "efekt": [
+       "emoji"
+      ],
+      "ozet": "Liste maddeleri yazıyla"
+     },
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "zoom",
+      "gecis": "zoom_gecis",
+      "efekt": [],
+      "ozet": "Kapanış cümlesi"
+     }
+    ]
+   }
+  },
+  "bes509x": {
+   "bicim": "reels",
+   "duration": 9,
+   "cuts": [
+    2.2,
+    5.0
+   ],
+   "silence": [
+    3,
+    4
+   ],
+   "audio": true,
+   "apify": {
+    "uses_original_audio": false,
+    "audio_id": null
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": 1.5,
+     "gorunen": "Eski fotoğraf",
+     "soylenen": "Üç ay önce buradaydım",
+     "ekran_yazisi": "",
+     "tip": "hikaye",
+     "ilk_kare": "yuz"
+    },
+    "ses": {
+     "konusan_var": true,
+     "ses_tipi": "kadin",
+     "kel_dk": 150,
+     "muzik": {
+      "var": true,
+      "tur": "akustik"
+     },
+     "efektler": [
+      "pop"
+     ]
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.4,
+     "stil": "el",
+     "konum": "alt",
+     "altyazi": "vurgulu_kelime"
+    },
+    "yapi": {
+     "sablon": "once_sonra",
+     "madde_sayisi": null,
+     "dongu": false
+    },
+    "cta": [
+     {
+      "tur": "takip",
+      "sn": 8,
+      "yer": "ekran"
+     }
+    ],
+    "risk": [
+     "once_sonra"
+    ],
+    "sahne_etiketleri": [
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "sabit",
+      "gecis": "kesme",
+      "efekt": [
+       "metin_animasyon"
+      ],
+      "ozet": "Koç kameraya konuşuyor"
+     },
+     {
+      "cekim": "b_roll",
+      "kamera": "el",
+      "gecis": "kesme",
+      "efekt": [],
+      "ozet": "Tabakta yemek görüntüsü"
+     },
+     {
+      "cekim": "yazi_uzeri",
+      "kamera": "sabit",
+      "gecis": "flas",
+      "efekt": [
+       "emoji"
+      ],
+      "ozet": "Liste maddeleri yazıyla"
+     },
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "zoom",
+      "gecis": "zoom_gecis",
+      "efekt": [],
+      "ozet": "Kapanış cümlesi"
+     }
+    ]
+   }
+  },
+  "dem101x": {
+   "bicim": "reels",
+   "duration": 10,
+   "cuts": [
+    1.8,
+    4.2,
+    7.5
+   ],
+   "silence": [
+    6,
+    7
+   ],
+   "audio": true,
+   "apify": {
+    "uses_original_audio": false,
+    "audio_id": null
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": 1.5,
+     "gorunen": "Bulanık tabak",
+     "soylenen": "Sırrı şu",
+     "ekran_yazisi": "SIRRI ŞU",
+     "tip": "merak",
+     "ilk_kare": "nesne"
+    },
+    "ses": {
+     "konusan_var": true,
+     "ses_tipi": "kadin",
+     "kel_dk": 150,
+     "muzik": {
+      "var": true,
+      "tur": "dramatik"
+     },
+     "efektler": [
+      "pop"
+     ]
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.4,
+     "stil": "kutulu_kalin",
+     "konum": "alt",
+     "altyazi": "vurgulu_kelime"
+    },
+    "yapi": {
+     "sablon": "hikaye",
+     "madde_sayisi": null,
+     "dongu": false
+    },
+    "cta": [
+     {
+      "tur": "link_bio",
+      "sn": 9,
+      "yer": "ekran"
+     }
+    ],
+    "risk": [],
+    "sahne_etiketleri": [
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "sabit",
+      "gecis": "kesme",
+      "efekt": [
+       "metin_animasyon"
+      ],
+      "ozet": "Koç kameraya konuşuyor"
+     },
+     {
+      "cekim": "b_roll",
+      "kamera": "el",
+      "gecis": "kesme",
+      "efekt": [],
+      "ozet": "Tabakta yemek görüntüsü"
+     },
+     {
+      "cekim": "yazi_uzeri",
+      "kamera": "sabit",
+      "gecis": "flas",
+      "efekt": [
+       "emoji"
+      ],
+      "ozet": "Liste maddeleri yazıyla"
+     },
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "zoom",
+      "gecis": "zoom_gecis",
+      "efekt": [],
+      "ozet": "Kapanış cümlesi"
+     }
+    ]
+   }
+  },
+  "dem107x": {
+   "bicim": "reels",
+   "duration": 14,
+   "cuts": [
+    2.0,
+    5.0,
+    9.0
+   ],
+   "silence": null,
+   "audio": true,
+   "apify": {
+    "uses_original_audio": false,
+    "audio_id": null
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": 1.5,
+     "gorunen": "Ekran kaydı",
+     "soylenen": "Tabloyu nasıl doldururum",
+     "ekran_yazisi": "ADIM ADIM",
+     "tip": "demo",
+     "ilk_kare": "ekran"
+    },
+    "ses": {
+     "konusan_var": true,
+     "ses_tipi": "kadin",
+     "kel_dk": 150,
+     "muzik": {
+      "var": true,
+      "tur": "lofi"
+     },
+     "efektler": [
+      "pop"
+     ]
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.4,
+     "stil": "kutulu_kalin",
+     "konum": "alt",
+     "altyazi": "vurgulu_kelime"
+    },
+    "yapi": {
+     "sablon": "egitim_adim",
+     "madde_sayisi": 4,
+     "dongu": false
+    },
+    "cta": [
+     {
+      "tur": "kaydet",
+      "sn": 13,
+      "yer": "soz"
+     }
+    ],
+    "risk": [],
+    "sahne_etiketleri": [
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "sabit",
+      "gecis": "kesme",
+      "efekt": [
+       "metin_animasyon"
+      ],
+      "ozet": "Koç kameraya konuşuyor"
+     },
+     {
+      "cekim": "b_roll",
+      "kamera": "el",
+      "gecis": "kesme",
+      "efekt": [],
+      "ozet": "Tabakta yemek görüntüsü"
+     },
+     {
+      "cekim": "yazi_uzeri",
+      "kamera": "sabit",
+      "gecis": "flas",
+      "efekt": [
+       "emoji"
+      ],
+      "ozet": "Liste maddeleri yazıyla"
+     },
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "zoom",
+      "gecis": "zoom_gecis",
+      "efekt": [],
+      "ozet": "Kapanış cümlesi"
+     }
+    ]
+   }
+  },
+  "fit301x": {
+   "bicim": "reels",
+   "duration": 11,
+   "cuts": [
+    1.5,
+    3.5,
+    6.5
+   ],
+   "silence": [
+    7.5,
+    8.5
+   ],
+   "audio": true,
+   "apify": {
+    "uses_original_audio": false,
+    "audio_id": null
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": 1.5,
+     "gorunen": "Spor salonu",
+     "soylenen": "30 günde ilk adım",
+     "ekran_yazisi": "30 GÜN",
+     "tip": "vaat",
+     "ilk_kare": "yuz"
+    },
+    "ses": {
+     "konusan_var": true,
+     "ses_tipi": "kadin",
+     "kel_dk": 150,
+     "muzik": {
+      "var": true,
+      "tur": "elektronik"
+     },
+     "efektler": [
+      "pop"
+     ]
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.4,
+     "stil": "kutulu_kalin",
+     "konum": "alt",
+     "altyazi": "vurgulu_kelime"
+    },
+    "yapi": {
+     "sablon": "liste",
+     "madde_sayisi": 3,
+     "dongu": false
+    },
+    "cta": [
+     {
+      "tur": "paylas",
+      "sn": 10,
+      "yer": "soz"
+     }
+    ],
+    "risk": [],
+    "sahne_etiketleri": [
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "sabit",
+      "gecis": "kesme",
+      "efekt": [
+       "metin_animasyon"
+      ],
+      "ozet": "Koç kameraya konuşuyor"
+     },
+     {
+      "cekim": "b_roll",
+      "kamera": "el",
+      "gecis": "kesme",
+      "efekt": [],
+      "ozet": "Tabakta yemek görüntüsü"
+     },
+     {
+      "cekim": "yazi_uzeri",
+      "kamera": "sabit",
+      "gecis": "flas",
+      "efekt": [
+       "emoji"
+      ],
+      "ozet": "Liste maddeleri yazıyla"
+     },
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "zoom",
+      "gecis": "zoom_gecis",
+      "efekt": [],
+      "ozet": "Kapanış cümlesi"
+     }
+    ]
+   }
+  },
+  "wel401x": {
+   "bicim": "reels",
+   "duration": 13,
+   "cuts": [
+    2.5,
+    6.0
+   ],
+   "silence": [
+    9,
+    10
+   ],
+   "audio": true,
+   "apify": {
+    "uses_original_audio": false,
+    "audio_id": null
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": 1.5,
+     "gorunen": "Yoga mat",
+     "soylenen": "Herkes yanılıyor",
+     "ekran_yazisi": "",
+     "tip": "zit_gorus",
+     "ilk_kare": "mekan"
+    },
+    "ses": {
+     "konusan_var": true,
+     "ses_tipi": "kadin",
+     "kel_dk": 150,
+     "muzik": {
+      "var": true,
+      "tur": "akustik"
+     },
+     "efektler": [
+      "pop"
+     ]
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.4,
+     "stil": "kutulu_kalin",
+     "konum": "alt",
+     "altyazi": "vurgulu_kelime"
+    },
+    "yapi": {
+     "sablon": "soru_cevap",
+     "madde_sayisi": null,
+     "dongu": false
+    },
+    "cta": [
+     {
+      "tur": "yorum_kelime",
+      "sn": 12,
+      "yer": "soz"
+     }
+    ],
+    "risk": [],
+    "sahne_etiketleri": [
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "sabit",
+      "gecis": "kesme",
+      "efekt": [
+       "metin_animasyon"
+      ],
+      "ozet": "Koç kameraya konuşuyor"
+     },
+     {
+      "cekim": "b_roll",
+      "kamera": "el",
+      "gecis": "kesme",
+      "efekt": [],
+      "ozet": "Tabakta yemek görüntüsü"
+     },
+     {
+      "cekim": "yazi_uzeri",
+      "kamera": "sabit",
+      "gecis": "flas",
+      "efekt": [
+       "emoji"
+      ],
+      "ozet": "Liste maddeleri yazıyla"
+     },
+     {
+      "cekim": "yuz_konusma",
+      "kamera": "zoom",
+      "gecis": "zoom_gecis",
+      "efekt": [],
+      "ozet": "Kapanış cümlesi"
+     }
+    ]
+   }
+  },
+  "bes502x": {
+   "bicim": "carousel",
+   "slayt_sayisi": 4,
+   "apify": {
+    "slayt_sayisi": 4
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": null,
+     "gorunen": null,
+     "soylenen": null,
+     "ekran_yazisi": null,
+     "tip": null,
+     "ilk_kare": null
+    },
+    "karusel": {
+     "kaydir_isareti": true,
+     "slaytlar": [
+      {
+       "tip": "kapak",
+       "metin": "5 hata",
+       "kelime": 2,
+       "ozet": "Kapak başlığı"
+      },
+      {
+       "tip": "madde",
+       "metin": "Hata 1: öğün atlamak",
+       "kelime": 4,
+       "ozet": "Birinci madde"
+      },
+      {
+       "tip": "cta",
+       "metin": "Kaydet",
+       "kelime": 1,
+       "ozet": "Kaydetmeye çağrı"
+      }
+     ]
+    },
+    "yapi": {
+     "sablon": "liste",
+     "madde_sayisi": 5,
+     "dongu": null
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.8,
+     "stil": "duz",
+     "konum": "orta",
+     "altyazi": "yok"
+    },
+    "cta": [
+     {
+      "tur": "kaydet",
+      "sn": null,
+      "yer": "ekran"
+     }
+    ],
+    "risk": [],
+    "sahne_etiketleri": []
+   }
+  },
+  "dem102x": {
+   "bicim": "carousel",
+   "slayt_sayisi": 3,
+   "apify": {
+    "slayt_sayisi": 3
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": null,
+     "gorunen": null,
+     "soylenen": null,
+     "ekran_yazisi": null,
+     "tip": null,
+     "ilk_kare": null
+    },
+    "karusel": {
+     "kaydir_isareti": true,
+     "slaytlar": [
+      {
+       "tip": "kapak",
+       "metin": "5 hata",
+       "kelime": 2,
+       "ozet": "Kapak başlığı"
+      },
+      {
+       "tip": "madde",
+       "metin": "Hata 1: öğün atlamak",
+       "kelime": 4,
+       "ozet": "Birinci madde"
+      },
+      {
+       "tip": "cta",
+       "metin": "Kaydet",
+       "kelime": 1,
+       "ozet": "Kaydetmeye çağrı"
+      }
+     ]
+    },
+    "yapi": {
+     "sablon": "liste",
+     "madde_sayisi": 5,
+     "dongu": null
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.8,
+     "stil": "duz",
+     "konum": "orta",
+     "altyazi": "yok"
+    },
+    "cta": [
+     {
+      "tur": "kaydet",
+      "sn": null,
+      "yer": "ekran"
+     }
+    ],
+    "risk": [],
+    "sahne_etiketleri": []
+   }
+  },
+  "fit302x": {
+   "bicim": "carousel",
+   "slayt_sayisi": 5,
+   "apify": {
+    "slayt_sayisi": 5
+   },
+   "model": {
+    "kanca": {
+     "sure_sn": null,
+     "gorunen": null,
+     "soylenen": null,
+     "ekran_yazisi": null,
+     "tip": null,
+     "ilk_kare": null
+    },
+    "karusel": {
+     "kaydir_isareti": true,
+     "slaytlar": [
+      {
+       "tip": "kapak",
+       "metin": "5 hata",
+       "kelime": 2,
+       "ozet": "Kapak başlığı"
+      },
+      {
+       "tip": "madde",
+       "metin": "Hata 1: öğün atlamak",
+       "kelime": 4,
+       "ozet": "Birinci madde"
+      },
+      {
+       "tip": "cta",
+       "metin": "Kaydet",
+       "kelime": 1,
+       "ozet": "Kaydetmeye çağrı"
+      }
+     ]
+    },
+    "yapi": {
+     "sablon": "liste",
+     "madde_sayisi": 5,
+     "dongu": null
+    },
+    "yazi": {
+     "var": true,
+     "oran": 0.8,
+     "stil": "duz",
+     "konum": "orta",
+     "altyazi": "yok"
+    },
+    "cta": [
+     {
+      "tur": "kaydet",
+      "sn": null,
+      "yer": "ekran"
+     }
+    ],
+    "risk": [],
+    "sahne_etiketleri": []
+   }
+  }
+ }
+}

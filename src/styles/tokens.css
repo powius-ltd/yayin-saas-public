@@ -1,0 +1,87 @@
+/* Tema belirteçleri (v4 taslağından). Bileşende sabit değer yok. Medya sorgusu eşiği: 800px (CSS değişkeni medya sorgusunda çalışmaz). */
+/* Marka: tek kaynak. Toprak turuncusu; türevler color-mix ile (YAY-15, TASARIM-KARARLARI "Renk"). */
+:root{
+  --brand:oklch(58.6% 0.152 40.8);
+  --brand-strong:color-mix(in oklab, var(--brand) 80%, black);   /* beyaz üstünde metin/dolgu (AA) */
+  --brand-soft:color-mix(in oklab, var(--brand) 12%, white);     /* ikon zemini */
+  --brand-faint:color-mix(in oklab, var(--brand) 6%, white);     /* sparkline alanı, öneri kartı */
+  --brand-line:color-mix(in oklab, var(--brand) 30%, white);     /* ince marka çizgisi */
+  --brand-glow:color-mix(in oklab, var(--brand) 55%, transparent);   /* kutu arkası ışık, çekirdek */
+  --brand-glow-2:color-mix(in oklab, var(--brand) 22%, transparent); /* kutu arkası ışık, dış */
+  --brand-wash:color-mix(in oklab, var(--brand) 4%, transparent);    /* tuval zemininde sıcaklık */
+  --on-brand:oklch(100% 0 0);
+}
+:root{
+  /* yüzeyler: nötr, canlı; krem değil */
+  --bg:oklch(96.1% 0.003 264.5); --bg-top:oklch(97.9% 0.002 247.8);
+  --surface:oklch(100% 0 0); --surface-muted:oklch(95.2% 0.004 270); --surface-faint:oklch(97.6% 0.003 264.5);
+  --scrim:oklch(21.1% 0.008 285.7 / .22);
+  /* metin */
+  --text:oklch(23.2% 0.006 285.9); --text-muted:oklch(50.2% 0.013 280.2); --text-faint:oklch(69.1% 0.012 280.4); --text-inverse:oklch(100% 0 0);
+  /* çizgi */
+  --line:oklch(91.9% 0.006 275); --line-strong:oklch(85.2% 0.008 278.6); --line-faint:oklch(94.5% 0.004 275);
+  --grid-dot:oklch(24.5% 0.016 274.2 / .11);
+  /* eski adlar: marka türevlerine bağlı (vurgu tek aileden) */
+  --accent-bottleneck:var(--brand-strong); --accent-bottleneck-soft:var(--brand-faint); --accent-bottleneck-line:var(--brand-line); --accent-bottleneck-border:var(--brand-strong);
+  --on-accent:var(--on-brand);
+  /* oklar */
+  --arrow:oklch(79% 0.01 279.6);
+  /* köşe, gölge */
+  --radius-s:7px; --radius-m:12px; --radius-l:18px; --radius-pill:999px;
+  --shadow-box:0 1px 0 oklch(18% 0.015 280 / .04), 0 2px 6px oklch(18% 0.015 280 / .05);
+  --shadow-contact:oklch(20.1% 0.025 65.7 / .2);  /* kutunun yere değdiği koyu iz: ağırlık */
+  --shadow-pop:0 12px 32px oklch(18% 0.015 280 / .14), 0 2px 6px oklch(18% 0.015 280 / .06);
+  --shadow-panel:-24px 0 60px oklch(18% 0.015 280 / .12);
+  --shadow-sheet:0 -12px 40px oklch(18% 0.015 280 / .16);
+  /* yazı: DM Sans (next/font, layout.tsx --font-dm-sans verir) */
+  --font-body:var(--font-dm-sans),system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-mono:ui-monospace,Menlo,Consolas,monospace;
+  --fs-xs:12.5px; --fs-s:14px; --fs-m:15.5px; --fs-l:19px; --fs-xl:27px;
+  --fs-number:40px; --fs-health:40px;
+  --fw-regular:400; --fw-medium:500; --fw-semibold:600; --fw-bold:700;
+  --lh-text:1.45;
+  /* boşluk */
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px;
+  --gutter:16px;
+  /* yerleşim */
+  --map-max:1360px; --arrow-w:120px; --arrow-h-mobile:44px; --line-w:2px;
+  --panel-w:420px; --panel-h-mobile:86vh; --touch-min:44px;
+  --z-panel:20; --z-scrim:10;
+  --ease:180ms cubic-bezier(.2,.7,.2,1);
+}
+/* v4: kutu ekleme */
+:root{
+  --kind-bar-w:6px; --plus-size:26px; --plus-hit:44px;
+  --state-dot:10px; --panel-h-full:100dvh; --toast-bottom:24px;
+  --switch-w:44px; --switch-h:26px; --switch-knob:20px;
+  --z-toast:40; --line-dashed:var(--line-strong);
+}
+/* içerik kutusu */
+:root{--thumb-size:56px; --stat-min:120px}
+/* tuval: durum renkleri (yalnız durum için) ve kutu ışığı */
+:root{
+  --danger:oklch(54.3% 0.179 28.6); --danger-soft:oklch(95.6% 0.019 25.6);
+  --danger-glow:color-mix(in oklab, var(--danger) 55%, transparent);
+  --danger-glow-2:color-mix(in oklab, var(--danger) 20%, transparent);
+  --status-running:var(--brand); --status-success:oklch(52.9% 0.106 154.6); --status-error:var(--danger);
+  --canvas-h:76dvh; --canvas-h-mobile:64dvh; --canvas-min-h:460px;
+  --node-w:210px; --node-h:224px; --ring-w:1px; --ring-w-running:3px; --ring-spin:2.4s; --status-running-soft:var(--brand-faint); --edge-bottleneck-w:4px; --edge-w:1.6px;
+  --icon-box:34px; --icon-size:19px; --spark-h:36px; --spark-w:1.6px;
+  --halo-blur:22px; --breath:4.8s; --grid-gap:22px;
+}
+/* Gerçeklik skoru + kat bantları (YAY-13) */
+:root{
+  --score-good:#2d7a4b; --score-good-soft:#e6f2ea;
+  --score-warn:#8a6100; --score-warn-soft:#fbf1d9;
+  --score-bad:#b3261e; --score-bad-soft:#fbe9e7;
+  --band-2x:#2f5fb3; --band-5x:#6b3fa0; --band-10x:#b3261e;
+  --bar-h:10px;
+}
+/* Video kartı (YAY-14): anatomi rol renkleri (kategorik; metin listesi her zaman yanında), kart katmanı */
+:root{
+  --role-kanca:oklch(55% 0.13 255); --role-baglam:oklch(76% 0.05 255); --role-govde:oklch(68% 0.09 175);
+  --role-donus:oklch(60% 0.12 305); --role-kanit:oklch(74% 0.11 85); --role-kapanis:oklch(70% 0.02 280);
+  --role-cta:var(--brand);
+  --strip-h:14px; --seg-gap:2px; --dot-size:10px;
+  --card-w:560px; --z-card:30;
+}

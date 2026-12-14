@@ -1,0 +1,69 @@
+{
+  "title": "Sales",
+  "close": "Close",
+  "upload": "Upload CSV",
+  "unit": "sales · this month",
+  "moreCurrencies": "+{n} currencies",
+  "noneThisMonth": "No sales this month",
+  "summaryTitle": "This month",
+  "stats": {
+    "count": "Sales",
+    "last30": "Last 30 days"
+  },
+  "totalsTitle": "Revenue (by currency)",
+  "totalsHow": "Different currencies are not added up; each is shown separately.",
+  "noCurrency": "Unknown currency",
+  "sourceTitle": "Source",
+  "unknownSource": "{n} sales have an unknown source",
+  "sourceHow": "Once a contact list (email, WhatsApp) is connected, sales will be matched by buyer email.",
+  "uploadTitle": "Upload CSV",
+  "uploadHow": "A Stripe, Shopier or Skool export; up to 2 MB and 10,000 rows. Uploading the same file again does not change the count.",
+  "choose": "Choose file",
+  "uploading": "Uploading…",
+  "mapTitle": "Map columns",
+  "mapHow": "We did not recognise this file's format. Pick the right column for each field.",
+  "required": "required",
+  "none": "— none —",
+  "sample": "e.g. {v}",
+  "mapSubmit": "Map and upload",
+  "cancel": "Cancel",
+  "fields": {
+    "date": "Date",
+    "email": "Buyer email",
+    "amount": "Amount",
+    "currency": "Currency",
+    "product": "Product",
+    "utmSource": "utm_source",
+    "utmCampaign": "utm_campaign"
+  },
+  "report": {
+    "title": "Last upload",
+    "template": "Format: {t} · {n} rows",
+    "inserted": "{n} new sales added",
+    "duplicates": "{n} rows already existed and were not counted again",
+    "errors": "{n} rows could not be read",
+    "lines": "row {lines}"
+  },
+  "templates": {
+    "stripe": "Stripe",
+    "shopier": "Shopier",
+    "skool": "Skool",
+    "manual": "Manual mapping"
+  },
+  "rowErrors": {
+    "invalid_date": "Date could not be read",
+    "invalid_email": "Invalid email",
+    "invalid_amount": "Amount could not be read or is zero",
+    "not_paid": "Payment failed or was refunded",
+    "short_row": "Missing columns"
+  },
+  "errors": {
+    "auth": "You are not allowed to do this, please sign in again.",
+    "no_file": "Choose a CSV file first.",
+    "too_large": "The file is larger than the 2 MB limit.",
+    "too_many_rows": "The file has more than the 10,000 row limit.",
+    "empty": "The file has no rows below the header.",
+    "bad_mapping": "Pick a different column for date, email and amount.",
+    "failed": "The upload failed, please try again shortly."
+  }
+}

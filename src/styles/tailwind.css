@@ -1,0 +1,44 @@
+/* Tailwind v4 + shadcn (React Flow UI bileşenleri için). Preflight (reset) bilerek YOK: düz CSS sayfaları bozulmasın.
+   Renk, köşe, font tek yerden: tokens.css. shadcn adları ve Tailwind'in sabit paletindeki kullanılan tonlar bizim belirteçlere eşlenir. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Uygulama yalnız açık tema; sistem karanlık modu dark: sınıflarını açmasın. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --color-card: var(--surface);
+  --color-card-foreground: var(--text);
+  --color-popover: var(--surface);
+  --color-popover-foreground: var(--text);
+  --color-primary: var(--brand-strong);
+  --color-primary-foreground: var(--on-brand);
+  --color-secondary: var(--surface-muted);
+  --color-secondary-foreground: var(--text);
+  --color-muted: var(--surface-muted);
+  --color-muted-foreground: var(--text-muted);
+  --color-accent: var(--surface-muted);
+  --color-accent-foreground: var(--text);
+  --color-destructive: var(--danger);
+  --color-border: var(--line);
+  --color-input: var(--line);
+  --color-ring: var(--brand-line);
+  /* node-status-indicator Tailwind paletini adıyla kullanır: durum belirteçlerine bağla */
+  --color-blue-700: var(--status-running);
+  --color-emerald-600: var(--status-success);
+  --color-red-400: var(--status-error);
+  --radius-sm: var(--radius-s);
+  --radius-md: var(--radius-m);
+  --radius-lg: var(--radius-l);
+  --font-sans: var(--font-body);
+}
+
+/* Preflight yerine yalnız tuval kabında gereken sıfırlamalar (kapsamlı). */
+@layer base {
+  .tuval, .tuval *, .tuval *::before, .tuval *::after { border-color: var(--line); }
+  .tuval button { background: transparent; border: 0; padding: 0; }
+  .tuval h3 { font-size: inherit; }
+}

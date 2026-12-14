@@ -1,0 +1,12 @@
+/* İçerik kutusu: panel içeriği. Panel/scrim/post-row iskeleti competitors.css'te; yalnız tokens.css değişkenleri. */
+.node-unit{font-size:var(--fs-s);color:var(--text-muted)}
+.node-status.is-error{color:var(--accent-bottleneck)}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(var(--stat-min),1fr));gap:var(--sp-3);margin:0}
+.stat{display:flex;flex-direction:column;gap:var(--sp-1);padding:var(--sp-3) var(--sp-4);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface)}
+.stat dt{font-size:var(--fs-xs);color:var(--text-muted)}
+.stat dd{margin:0;font-size:var(--fs-l);font-weight:var(--fw-bold)}
+.rate{font-size:var(--fs-xl);font-weight:var(--fw-bold)}
+.top-row{grid-template-columns:var(--thumb-size) 1fr}
+.thumb{width:var(--thumb-size);height:var(--thumb-size);border-radius:var(--radius-s);object-fit:cover;background:var(--surface-muted)}
+.thumb-empty{display:block}
+.panel-actions{display:flex;flex-direction:column;gap:var(--sp-3)}

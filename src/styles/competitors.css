@@ -1,0 +1,65 @@
+/* Rakipler kutusu: panel (sağdan, mobilde alttan), liste, form. Yalnız tokens.css değişkenleri. */
+.node-btn{cursor:pointer;font:inherit;color:inherit;width:100%}
+.node-btn:hover{border-color:var(--line-strong)}
+
+.scrim{position:fixed;inset:0;background:var(--scrim);opacity:0;pointer-events:none;transition:opacity var(--ease);z-index:var(--z-scrim)}
+.scrim.on{opacity:1;pointer-events:auto}
+.panel{position:fixed;top:0;right:0;bottom:0;width:min(var(--panel-w),100%);background:var(--surface);border-left:1px solid var(--line);box-shadow:var(--shadow-panel);z-index:var(--z-panel);display:flex;flex-direction:column;transform:translateX(100%);visibility:hidden;transition:transform var(--ease),visibility var(--ease)}
+.panel.on{transform:none;visibility:visible}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-3);padding:var(--sp-4) var(--sp-5);border-bottom:1px solid var(--line)}
+.panel-head h2{font-size:var(--fs-l);font-weight:var(--fw-bold)}
+.close{min-width:var(--touch-min);min-height:var(--touch-min);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface)}
+.panel-scroll{overflow-y:auto;padding:var(--sp-5);display:flex;flex-direction:column;gap:var(--sp-5)}
+.sub-title,.form-title{font-size:var(--fs-s);font-weight:var(--fw-bold);color:var(--text-muted);margin-bottom:var(--sp-2)}
+
+.form{display:flex;flex-direction:column;gap:var(--sp-5)}
+.back{align-self:flex-start}
+.field{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:var(--sp-2);min-width:0}
+.field label,.field legend{font-size:var(--fs-s);font-weight:var(--fw-medium);color:var(--text-muted);padding:0}
+.field input[type=text]{min-height:var(--touch-min);padding:0 var(--sp-3);border:1px solid var(--line-strong);border-radius:var(--radius-m);background:var(--surface);width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;margin:0}
+.chips span{display:inline-flex;align-items:center;min-height:var(--touch-min);padding:0 var(--sp-4);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface);font-size:var(--fs-s);color:var(--text)}
+.chips input:checked+span{border-color:var(--text);background:var(--surface-muted);font-weight:var(--fw-bold)}
+.chips input:focus-visible+span{outline:2px solid var(--text);outline-offset:2px}
+.form-actions{display:flex;gap:var(--sp-3);flex-wrap:wrap}
+.btn:disabled{opacity:.55;cursor:default}
+
+.comp-list,.post-list{list-style:none;margin:0 0 var(--sp-4);padding:0;display:flex;flex-direction:column;gap:var(--sp-3)}
+.comp-row{display:flex;flex-direction:column;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface-faint)}
+.comp-row.is-selected{border-color:var(--text);background:var(--surface)}
+.comp-main{display:flex;flex-direction:column;gap:var(--sp-1);text-align:left;background:none;border:0;padding:0;min-height:var(--touch-min);font-size:var(--fs-s)}
+.comp-main b{font-size:var(--fs-m);font-weight:var(--fw-bold)}
+.comp-actions{display:flex;gap:var(--sp-2);flex-wrap:wrap}
+.comp-actions .btn{padding:0 var(--sp-4);font-size:var(--fs-s)}
+.row-error{color:var(--accent-bottleneck)}
+.add-more{width:100%}
+
+.post-row{display:grid;grid-template-columns:auto 1fr;gap:var(--sp-1) var(--sp-4);align-items:center;padding:var(--sp-3) var(--sp-4);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface)}
+.post-row .link-btn{grid-column:1 / -1;justify-self:start}
+.ratio{font-size:var(--fs-l);font-weight:var(--fw-bold);white-space:nowrap}
+.post-meta{display:flex;flex-direction:column;font-size:var(--fs-s);min-width:0}
+
+/* Gerçeklik rozeti, kat bandı, bayraklar, sekmeler (YAY-13) */
+a.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:var(--text)}
+.real-wrap{display:flex;flex-direction:column;gap:var(--sp-1);align-items:flex-start}
+.real-note{font-size:var(--fs-xs)}
+.badge{display:inline-flex;align-items:center;padding:0 var(--sp-2);border:1px solid var(--line);border-radius:var(--radius-s);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--text-muted);background:var(--surface)}
+.badge.is-good{color:var(--score-good);background:var(--score-good-soft);border-color:var(--score-good)}
+.badge.is-warn{color:var(--score-warn);background:var(--score-warn-soft);border-color:var(--score-warn)}
+.badge.is-bad{color:var(--score-bad);background:var(--score-bad-soft);border-color:var(--score-bad)}
+.chip-kat.is-2x{color:var(--band-2x)}
+.chip-kat.is-5x{color:var(--band-5x)}
+.chip-kat.is-10x{color:var(--band-10x)}
+.chip-row{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.tabs{display:flex;gap:var(--sp-2);border-bottom:1px solid var(--line)}
+.tab{min-height:var(--touch-min);padding:0 var(--sp-4);background:none;border:0;border-bottom:var(--line-w) solid transparent;color:var(--text-muted);font-weight:var(--fw-medium)}
+.tab.is-on{color:var(--text);border-bottom-color:var(--text)}
+.suggest-card{display:flex;align-items:center;justify-content:space-between;gap:var(--sp-3);flex-wrap:wrap;padding:var(--sp-3) var(--sp-4);border:1px solid var(--accent-bottleneck-line);border-radius:var(--radius-m);background:var(--accent-bottleneck-soft)}
+
+@media (max-width:800px){
+  .panel{top:auto;left:0;right:0;width:100%;height:var(--panel-h-mobile);border-left:0;border-radius:var(--radius-l) var(--radius-l) 0 0;box-shadow:var(--shadow-sheet);transform:translateY(100%)}
+  .panel.on{transform:none}
+  .panel-scroll{padding:var(--sp-4)}
+}

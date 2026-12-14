@@ -1,0 +1,210 @@
+{
+  "inputUrl": "https://www.instagram.com/atolyenova",
+  "id": "15009035332",
+  "profilePicUrl": "https://example.invalid/pp/atolyenova.jpg",
+  "private": false,
+  "username": "atolyenova",
+  "fullName": "Atölye Nova",
+  "biography": "El yapımı seramik ve atölye günlükleri. Siparişler DM.",
+  "externalUrl": "https://atolyenova.example",
+  "followersCount": 18420,
+  "followsCount": 312,
+  "postsCount": 487,
+  "verified": false,
+  "isBusinessAccount": true,
+  "businessCategoryName": "Art",
+  "latestPosts": [
+    {
+      "id": "3600160814114380627",
+      "shortCode": "l2iFhmce1aq",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/l2iFhmce1aq/",
+      "caption": "Yeni sezon hazır #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-11-12T06:00:00.000Z",
+      "likesCount": 261,
+      "commentsCount": 10
+    },
+    {
+      "id": "3600056233536917716",
+      "shortCode": "YlImka2zxUn",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/YlImka2zxUn/",
+      "caption": "Atölyeden notlar #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-11-09T21:00:00.000Z",
+      "likesCount": 220,
+      "commentsCount": 15,
+      "productType": "clips",
+      "videoDuration": 51.1,
+      "videoViewCount": 1842,
+      "videoPlayCount": 2345
+    },
+    {
+      "id": "3600502008532173931",
+      "shortCode": "k2J20YBE1fh",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/k2J20YBE1fh/",
+      "caption": "Bu hafta ne denedik #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-11-07T09:00:00.000Z",
+      "likesCount": 986,
+      "commentsCount": 66
+    },
+    {
+      "id": "3600554796186741441",
+      "shortCode": "Cco_bdWDuaw",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/Cco_bdWDuaw/",
+      "caption": "Müşteri sorusu: cevabımız burada #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-11-04T21:00:00.000Z",
+      "likesCount": 268,
+      "commentsCount": 13,
+      "productType": "clips",
+      "videoDuration": 45.7,
+      "videoViewCount": 1951,
+      "videoPlayCount": 2457
+    },
+    {
+      "id": "3600880709335906431",
+      "shortCode": "XY72oa6lbTg",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/XY72oa6lbTg/",
+      "caption": "Perde arkası #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-11-02T10:00:00.000Z",
+      "likesCount": -1,
+      "commentsCount": 8
+    },
+    {
+      "id": "3600094432590762153",
+      "shortCode": "vigGjn49mmk",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/vigGjn49mmk/",
+      "caption": "Yeni sezon hazır #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-10-30T20:00:00.000Z",
+      "likesCount": 159,
+      "commentsCount": 10
+    },
+    {
+      "id": "3600492381195072084",
+      "shortCode": "IIp_V7YwpES",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/IIp_V7YwpES/",
+      "caption": "Atölyeden notlar #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-10-28T07:00:00.000Z",
+      "likesCount": 280,
+      "commentsCount": 17
+    },
+    {
+      "id": "3600700264228973537",
+      "shortCode": "UFjYL07wAb2",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/UFjYL07wAb2/",
+      "caption": "Bu hafta ne denedik #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-10-25T19:00:00.000Z",
+      "likesCount": 1065,
+      "commentsCount": 65,
+      "productType": "clips",
+      "videoDuration": 12,
+      "videoViewCount": 10616,
+      "videoPlayCount": 24000
+    },
+    {
+      "id": "3600417324479203671",
+      "shortCode": "EF-nt16_DKm",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/EF-nt16_DKm/",
+      "caption": "Müşteri sorusu: cevabımız burada #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-10-23T08:00:00.000Z",
+      "likesCount": 299,
+      "commentsCount": 17,
+      "productType": "clips",
+      "videoDuration": 14,
+      "videoViewCount": 1940,
+      "videoPlayCount": 2777
+    },
+    {
+      "id": "3600643499605590477",
+      "shortCode": "uaVlX_ScPrU",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/uaVlX_ScPrU/",
+      "caption": "Perde arkası #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-10-20T19:00:00.000Z",
+      "likesCount": 224,
+      "commentsCount": 7,
+      "productType": "clips",
+      "videoDuration": 17.2,
+      "videoViewCount": 1639,
+      "videoPlayCount": 2640
+    },
+    {
+      "id": "3600883476719725877",
+      "shortCode": "Mo0vzGFvNHV",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/Mo0vzGFvNHV/",
+      "caption": "Yeni sezon hazır #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-10-18T10:00:00.000Z",
+      "likesCount": 301,
+      "commentsCount": 19,
+      "productType": "clips",
+      "videoDuration": 40.8,
+      "videoViewCount": 3197,
+      "videoPlayCount": 5045
+    },
+    {
+      "id": "3600768336317269131",
+      "shortCode": "ONIoAk93h4D",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/ONIoAk93h4D/",
+      "caption": "Atölyeden notlar #atolyenova #uretim",
+      "hashtags": [
+        "atolyenova",
+        "uretim"
+      ],
+      "timestamp": "2026-10-15T19:00:00.000Z",
+      "likesCount": 291,
+      "commentsCount": 12
+    }
+  ]
+}

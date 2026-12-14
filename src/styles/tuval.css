@@ -1,0 +1,83 @@
+/* Tuval (React Flow). Görsel değer yalnız tokens.css; Tailwind yalnız React Flow UI bileşenlerinde. */
+.tuval-frame{position:relative}
+.tuval{position:relative;height:var(--canvas-h);min-height:var(--canvas-min-h);border:1px solid var(--line-faint);border-radius:var(--radius-l);overflow:hidden;
+  background:radial-gradient(90% 60% at 50% 60%, var(--brand-wash), transparent 75%),linear-gradient(var(--bg-top), var(--bg))}
+.tuval .react-flow{background:transparent}
+.tuval .react-flow__node{cursor:default;pointer-events:all !important} /* xyflow, seçilemeyen düğümde pointer-events:none verir; kutu içindeki düğmeler tıklanmalı */
+.sample-badge{position:absolute;top:var(--sp-3);left:var(--sp-3);z-index:5;padding:0 var(--sp-2);border:1px dashed var(--line-strong);border-radius:var(--radius-pill);background:var(--surface);font-size:var(--fs-xs);line-height:22px;color:var(--text-muted)}
+.tuval .react-flow__attribution{font-size:var(--fs-xs);background:transparent}
+/* Mobil: tek parmak sayfayı kaydırır. d3-zoom'un inline touch-action:none'ı ezilir; "Tuvali gez" açılınca tuval parmağı alır. */
+.tuval.page-scroll .react-flow__renderer,
+.tuval.page-scroll .react-flow__pane,
+.tuval.page-scroll .react-flow__viewport,
+.tuval.page-scroll .react-flow__zoompane{touch-action:pan-y !important}
+@media (prefers-reduced-motion: reduce){.flow-dot{display:none}}
+@media (max-width:800px){.tuval{height:var(--canvas-h-mobile)}}
+
+/* Kutu: beyaz kart, arkada sıcak ışık (hâle), altta yere değen gölge. Ağırlık her kutuda aynı. */
+.flow-node{position:relative;width:var(--node-w);isolation:isolate;transition:translate var(--ease)}
+.flow-node:hover{translate:0 -2px}
+.node-halo{position:absolute;z-index:-2;inset:18% -10% -20%;border-radius:50%;pointer-events:none;
+  background:radial-gradient(50% 50% at 50% 60%, var(--brand-glow) 0%, var(--brand-glow-2) 48%, transparent 76%);filter:blur(var(--halo-blur))}
+.node-contact{position:absolute;z-index:-1;left:8%;right:8%;bottom:-9px;height:18px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(50% 50% at 50% 50%, var(--shadow-contact), transparent 72%);filter:blur(4px)}
+.flow-node[data-bottleneck] .node-halo{background:radial-gradient(50% 50% at 50% 60%, var(--danger-glow) 0%, var(--danger-glow-2) 48%, transparent 76%);animation:halo-breath var(--breath) ease-in-out infinite}
+@keyframes halo-breath{0%,100%{opacity:.55;scale:.94}50%{opacity:1;scale:1.05}}
+@media (prefers-reduced-motion: reduce){.flow-node[data-bottleneck] .node-halo{animation:none}.flow-node{transition:none}.flow-node:hover{translate:none}}
+
+.tuval .status-ring-body > *{display:flex;flex-direction:column;min-height:var(--node-h);border-radius:var(--radius-l);border-color:var(--line);box-shadow:var(--shadow-box)}
+.tuval .flow-node[data-state="initial"] .status-ring-body > *{border-color:var(--line-strong);box-shadow:none}
+.flow-node[data-bottleneck] .status-ring-body > *{border-color:color-mix(in oklab, var(--danger) 30%, var(--line))}
+.tuval .flow-node .node{border:0;background:transparent;box-shadow:none;border-radius:var(--radius-l);padding:var(--sp-4) var(--sp-4) var(--sp-3);gap:0;flex:1}
+.node-top{display:flex;align-items:center;gap:var(--sp-2)}
+.node-ico{flex:none;display:grid;place-items:center;width:var(--icon-box);height:var(--icon-box);border-radius:var(--radius-s);background:var(--brand-soft);color:var(--brand-strong)}
+.node-ico svg{width:var(--icon-size);height:var(--icon-size)}
+.node.off .node-ico,.flow-node[data-state="initial"] .node-ico{background:var(--surface-muted);color:var(--text-muted)}
+.tuval .flow-node .node-num{margin-top:var(--sp-4);font-size:var(--fs-number);font-weight:var(--fw-bold);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.tuval .flow-node .node.off .node-num,.tuval .flow-node[data-state="initial"] .node-num{color:var(--text-faint)}
+.tuval .flow-node .node .connect{margin-top:auto}
+.node-num .node-unit{margin-left:var(--sp-1);font-size:var(--fs-m);font-weight:var(--fw-semibold);letter-spacing:0;color:var(--text-muted)}
+.tuval .flow-node .node-status{margin:var(--sp-2) 0 var(--sp-2);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+.tuval .flow-node .node-name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;line-height:1.3}
+.spark{display:block;flex:none;margin-top:auto;padding-top:var(--sp-3);width:100%;height:calc(var(--spark-h) + var(--sp-3))}
+.spark-line{fill:none;stroke:var(--brand);stroke-width:var(--spark-w);stroke-linecap:round;stroke-linejoin:round}
+.spark-area{fill:var(--brand-faint)}
+.flow-node[data-bottleneck] .spark-line{stroke:var(--danger)}
+.flow-node[data-bottleneck] .spark-area{fill:var(--danger-soft)}
+
+/* Durum rozeti: yalnız çalışan, hata ve darboğaz görünür; "Tamam" ve "Kurulmadı" sakin (ekran okuyucuda kalır). */
+.state-badge{position:absolute;top:calc(-1 * var(--sp-3));right:var(--sp-3);z-index:2;display:inline-flex;align-items:center;gap:var(--sp-1);padding:0 var(--sp-2);border:1px solid var(--line);border-radius:var(--radius-pill);background:var(--surface);font-size:var(--fs-xs);font-weight:var(--fw-semibold);line-height:22px;color:var(--text-muted)}
+.state-badge[data-state="initial"],.state-badge[data-state="success"]{width:1px;height:1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%)}
+.state-badge[data-state="loading"]{color:var(--brand-strong);border-color:var(--brand-line)}
+.state-badge[data-state="error"]{color:var(--status-error);border-color:var(--status-error)}
+.state-badge[data-state="bottleneck"]{color:var(--on-brand);background:var(--danger);border-color:var(--danger);text-transform:capitalize}
+.flow-node[data-bottleneck] .state-badge[data-state="loading"],.flow-node[data-bottleneck] .state-badge[data-state="error"]{right:auto;left:var(--sp-3)}
+
+/* Durum halkası (NodeStatusIndicator): sakin durumda görünmez (kart çizgisi yeter); çalışırken dönen marka yayı, hatada kırmızı. */
+.status-ring{position:relative}
+.status-ring-body{position:relative;z-index:1;border-radius:var(--radius-l);background:var(--surface)}
+.status-ring[data-status="initial"] .status-ring-body{background:var(--surface-faint)}
+.status-ring-edge{position:absolute;inset:calc(-1 * var(--ring-w));border-radius:calc(var(--radius-l) + var(--ring-w));overflow:hidden;pointer-events:none}
+.status-ring[data-status="error"] .status-ring-edge{--ring-w:2px;background:var(--status-error)}
+.status-ring[data-status="loading"] .status-ring-edge{--ring-w:var(--ring-w-running);background:var(--status-running-soft)}
+.status-ring[data-status="loading"] .status-ring-edge::before{content:"";position:absolute;left:50%;top:50%;width:max(220%,360px);aspect-ratio:1;translate:-50% -50%;background:conic-gradient(from 0deg,var(--status-running-soft) 0 55%,var(--brand-line) 72%,var(--status-running) 100%);animation:ring-spin var(--ring-spin) linear infinite}
+@keyframes ring-spin{to{rotate:360deg}}
+/* azaltılmış hareket: dönme yok, yay sabit ve görünür */
+@media (prefers-reduced-motion: reduce){.status-ring[data-status="loading"] .status-ring-edge::before{animation:none}}
+
+/* Ok oran etiketi: hap, çizginin üstünde (yatay) ya da yanında (dikey); oku örtmez. */
+.edge-label{position:absolute;pointer-events:none;max-width:calc(var(--node-w) * .65);padding:var(--sp-1) var(--sp-3);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface);font-family:var(--font-body);font-size:var(--fs-s);font-weight:var(--fw-semibold);line-height:1.3;color:var(--text-muted);text-align:center;white-space:pre-line;font-variant-numeric:tabular-nums}
+.edge-label[data-side="above"]{translate:-50% calc(-100% - var(--sp-2))}
+.edge-label[data-side="beside"]{translate:var(--sp-3) -50%;text-align:left}
+.edge-label[data-state="bottleneck"]{border-color:var(--danger);background:var(--danger);color:var(--on-brand);font-weight:var(--fw-bold);box-shadow:0 4px 14px var(--danger-glow-2)}
+.edge-label[data-state="off"]{color:var(--text-faint);background:var(--surface-faint)}
+
+/* Sıradaki adım şeridi: hattın hemen altında, sakin hap (tuvalin dışında: kutu ve yakınlaştırma düğmesini örtmez). */
+.next-step{display:flex;align-items:center;gap:var(--sp-2) var(--sp-5);flex-wrap:wrap;justify-content:center;width:fit-content;max-width:100%;margin:var(--sp-4) auto 0;padding:var(--sp-3) var(--sp-5);border:1px solid var(--line);border-radius:var(--radius-pill);background:var(--surface);box-shadow:var(--shadow-box);font-size:var(--fs-s);color:var(--text-muted)}
+.next-step-label{font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted)}
+.next-step-text{display:inline-flex;align-items:center;gap:var(--sp-1);font-weight:var(--fw-semibold);color:var(--brand-strong)}
+.next-step-text svg{width:var(--fs-m);height:var(--fs-m)}
+.next-step-loss{font-weight:var(--fw-semibold);color:var(--danger)}
+@media (max-width:800px){
+  .next-step{width:auto;margin-top:var(--sp-3);border-radius:var(--radius-l);justify-content:flex-start}
+}

@@ -1,0 +1,202 @@
+{
+  "inputUrl": "https://www.instagram.com/sisik.hesap",
+  "id": "1000002",
+  "profilePicUrl": "https://example.invalid/pp/sisik.hesap.jpg",
+  "private": false,
+  "username": "sisik.hesap",
+  "fullName": "Şişik Hesap",
+  "biography": "",
+  "externalUrl": "",
+  "followersCount": 11000,
+  "followsCount": 8000,
+  "postsCount": 6,
+  "verified": false,
+  "isBusinessAccount": true,
+  "businessCategoryName": "Health/Beauty",
+  "latestPosts": [
+    {
+      "id": "2000",
+      "shortCode": "sis200x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/sis200x/",
+      "caption": "Yeni gönderi #beslenme #fit",
+      "hashtags": [
+        "beslenme",
+        "fit"
+      ],
+      "timestamp": "2026-11-22T08:00:00.000Z",
+      "likesCount": 6,
+      "commentsCount": 0
+    },
+    {
+      "id": "2001",
+      "shortCode": "sis201x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/sis201x/",
+      "caption": "Bugün #fit #diyet",
+      "hashtags": [
+        "fit",
+        "diyet"
+      ],
+      "timestamp": "2026-11-19T09:00:00.000Z",
+      "likesCount": 3,
+      "commentsCount": 0,
+      "productType": "clips",
+      "videoDuration": 31.0,
+      "videoViewCount": 67,
+      "videoPlayCount": 84
+    },
+    {
+      "id": "2002",
+      "shortCode": "sis202x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/sis202x/",
+      "caption": "Gün #diyet #beslenme",
+      "hashtags": [
+        "diyet",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-17T10:00:00.000Z",
+      "likesCount": 6,
+      "commentsCount": 0
+    },
+    {
+      "id": "2003",
+      "shortCode": "sis203x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/sis203x/",
+      "caption": "Yeni gönderi #beslenme #fit",
+      "hashtags": [
+        "beslenme",
+        "fit"
+      ],
+      "timestamp": "2026-11-14T11:00:00.000Z",
+      "likesCount": 4,
+      "commentsCount": 0
+    },
+    {
+      "id": "2004",
+      "shortCode": "sis204x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/sis204x/",
+      "caption": "Bugün #fit #diyet",
+      "hashtags": [
+        "fit",
+        "diyet"
+      ],
+      "timestamp": "2026-11-11T12:00:00.000Z",
+      "likesCount": 5,
+      "commentsCount": 0,
+      "productType": "clips",
+      "videoDuration": 34.0,
+      "videoViewCount": 79,
+      "videoPlayCount": 99
+    },
+    {
+      "id": "2005",
+      "shortCode": "sis205x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/sis205x/",
+      "caption": "Gün #diyet #beslenme",
+      "hashtags": [
+        "diyet",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-08T13:00:00.000Z",
+      "likesCount": 5,
+      "commentsCount": 0
+    },
+    {
+      "id": "2006",
+      "shortCode": "sis206x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/sis206x/",
+      "caption": "Yeni gönderi #beslenme #fit",
+      "hashtags": [
+        "beslenme",
+        "fit"
+      ],
+      "timestamp": "2026-11-05T14:00:00.000Z",
+      "likesCount": 6,
+      "commentsCount": 0
+    },
+    {
+      "id": "2007",
+      "shortCode": "sis207x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/sis207x/",
+      "caption": "Bugün #fit #diyet",
+      "hashtags": [
+        "fit",
+        "diyet"
+      ],
+      "timestamp": "2026-11-02T15:00:00.000Z",
+      "likesCount": 6,
+      "commentsCount": 0,
+      "productType": "clips",
+      "videoDuration": 37.0,
+      "videoViewCount": 112,
+      "videoPlayCount": 140
+    },
+    {
+      "id": "2008",
+      "shortCode": "sis208x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/sis208x/",
+      "caption": "Gün #diyet #beslenme",
+      "hashtags": [
+        "diyet",
+        "beslenme"
+      ],
+      "timestamp": "2026-10-30T16:00:00.000Z",
+      "likesCount": 4,
+      "commentsCount": 0
+    },
+    {
+      "id": "2009",
+      "shortCode": "sis209x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/sis209x/",
+      "caption": "Yeni gönderi #beslenme #fit",
+      "hashtags": [
+        "beslenme",
+        "fit"
+      ],
+      "timestamp": "2026-10-27T17:00:00.000Z",
+      "likesCount": 3,
+      "commentsCount": 0,
+      "productType": "clips",
+      "videoDuration": 39.0,
+      "videoViewCount": 52,
+      "videoPlayCount": 65
+    },
+    {
+      "id": "2010",
+      "shortCode": "sis210x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/sis210x/",
+      "caption": "Bugün #fit #diyet",
+      "hashtags": [
+        "fit",
+        "diyet"
+      ],
+      "timestamp": "2026-10-24T08:00:00.000Z",
+      "likesCount": 4,
+      "commentsCount": 0
+    },
+    {
+      "id": "2011",
+      "shortCode": "sis211x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/sis211x/",
+      "caption": "Gün #diyet #beslenme",
+      "hashtags": [
+        "diyet",
+        "beslenme"
+      ],
+      "timestamp": "2026-10-21T09:00:00.000Z",
+      "likesCount": 5,
+      "commentsCount": 0
+    }
+  ]
+}

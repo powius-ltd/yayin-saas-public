@@ -1,0 +1,346 @@
+{
+  "app": {
+    "title": "Publishing map"
+  },
+  "topbar": {
+    "health": "Business health",
+    "focus": "To start, <b>connect your Instagram account</b>",
+    "account": "Account",
+    "language": "Language",
+    "signOut": "Sign out",
+    "focusFetching": "Instagram data is <b>being fetched</b>, it fills in shortly",
+    "focusError": "Instagram connection <b>needs renewing</b>",
+    "focusConnected": "Instagram is connected. Next: <b>connect a lead channel</b>"
+  },
+  "map": {
+    "aria": "Publishing map, waiting for connection",
+    "hint": "Connect Instagram first. The other boxes open in order; a suggestion only appears once a bottleneck shows up.",
+    "connect": "Connect",
+    "soon": "Coming soon",
+    "competitorsArrow": "ideas from competitors",
+    "nodes": {
+      "competitors": {
+        "name": "Competitors",
+        "status": "Add a few competitor accounts and ideas will show up here"
+      },
+      "content": {
+        "name": "Content (Instagram)",
+        "status": "Connect your Instagram account"
+      },
+      "followers": {
+        "name": "Followers",
+        "status": "Fills in once the account is connected"
+      },
+      "sales": {
+        "name": "Sales",
+        "status": "Connect your payment tool"
+      },
+      "request": {
+        "name": "Leads (WhatsApp / email)",
+        "status": "Connect WhatsApp or an email tool"
+      }
+    },
+    "state": {
+      "initial": "Not set up",
+      "loading": "Running",
+      "success": "Done",
+      "error": "Error"
+    },
+    "followersStatus": {
+      "loading": "Coming from Instagram",
+      "success": "Last 30 days, net",
+      "error": "Instagram connection needs renewing"
+    },
+    "canvas": {
+      "fit": "Fit",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "zoomLevel": "Zoom level",
+      "touchPan": "Move canvas",
+      "touchPanOn": "Move canvas: on",
+      "touchHelp": "Page scrolling is on. Press “Move canvas” to pan the canvas with a finger.",
+      "bottleneck": "bottleneck",
+      "sample": "Sample data",
+      "noData": "no data",
+      "arrowAria": "{from} → {to}: {rate}"
+    },
+    "requestArrow": "click → lead",
+    "next": {
+      "title": "Next step",
+      "band": {
+        "connect": "Connect your Instagram account",
+        "fetching": "Fetching Instagram data, filling in shortly",
+        "error": "Reconnect Instagram",
+        "connected": "Connect a lead channel"
+      },
+      "loss": "Biggest drop: {from} → {to}",
+      "short": {
+        "competitors": "Competitors",
+        "content": "Content",
+        "followers": "Followers",
+        "request": "Leads",
+        "sales": "Sales"
+      }
+    }
+  },
+  "login": {
+    "title": "Sign in",
+    "lead": "We will email you a sign-in link. No password.",
+    "email": "Email",
+    "submit": "Send link",
+    "sent": "Link sent. Check your email.",
+    "invalidEmail": "Enter a valid email.",
+    "sendFailed": "Could not send the link. Try again shortly.",
+    "linkFailed": "The sign-in link is invalid or expired. Request a new one."
+  },
+  "competitors": {
+    "summary": "{n, plural, one {# competitor} other {# competitors}} · {m, plural, one {# standout post} other {# standout posts}}",
+    "add": "Add competitor",
+    "title": "Competitors",
+    "close": "Close",
+    "back": "Back",
+    "listTitle": "Tracked accounts",
+    "followers": "{n} followers",
+    "lastRun": "Last fetch: {date}",
+    "never": "Not fetched yet",
+    "freq": {
+      "daily": "Every day",
+      "weekly": "Once a week",
+      "monthly": "Once a month",
+      "auto": "Automatic"
+    },
+    "freqLabel": "How often to check",
+    "fetchNow": "Fetch now",
+    "fetching": "Fetching…",
+    "remove": "Remove",
+    "removing": "Removing…",
+    "outliersTitle": "Standout posts · @{name}",
+    "noOutliers": "No standout posts yet.",
+    "notFetchedYet": "This account has not been fetched yet; standout posts will appear here once it is.",
+    "times": "{ratio}x",
+    "likes": "{n} likes",
+    "comments": "{n} comments",
+    "views": "{n} views",
+    "open": "Open on Instagram",
+    "formTitle": "Add competitor",
+    "username": "Instagram username",
+    "usernameHint": "atolyenova, @atolyenova or a profile link",
+    "submit": "Add",
+    "adding": "Fetching…",
+    "errors": {
+      "not_business": "This is not a public business or creator account.",
+      "not_public": "This account was not found or is private.",
+      "timeout": "The fetch timed out. Try again shortly.",
+      "busy": "This account is being fetched right now. Check back shortly.",
+      "invalid": "Enter a valid username or Instagram profile link.",
+      "limit": "You can add up to 5 competitors.",
+      "exists": "This account is already added.",
+      "rate_limited": "Instagram rate limit reached. Try again shortly.",
+      "failed": "The fetch failed. Try again shortly.",
+      "auth": "You are not allowed to do this. Sign in again.",
+      "budget": "This month's data allowance is used up. Try again next month.",
+      "daily": "You reached today's limit for adding. Try again tomorrow."
+    },
+    "realnessAvg": "Realness avg {n}",
+    "realnessLabel": "Realness",
+    "realnessNote": "Consistency of the numbers, not a follower audit.",
+    "realnessLow": "{n} ±{d}",
+    "realBand": {
+      "good": "consistent",
+      "warn": "caution",
+      "bad": "not credible"
+    },
+    "flags": {
+      "early": "early",
+      "low_conf": "low confidence",
+      "suspicious": "suspicious engagement",
+      "sales_signal": "sales call"
+    },
+    "hiddenPosts": "{n} hidden posts",
+    "showHidden": "Show",
+    "hideHidden": "Hide",
+    "tabs": {
+      "aria": "Box sections",
+      "mine": "My competitors",
+      "inspiration": "Inspiration"
+    },
+    "inspirationEmpty": "Inspiration sources will be listed here soon.",
+    "suggestionTitle": "{n} new competitor suggestions",
+    "suggestionCta": "See suggestions",
+    "budget": {
+      "warn": "You have used 80% of this month's data allowance: new suggestions are off, tracking continues.",
+      "full": "This month's data allowance is used up: discovery stopped, tracking continues."
+    },
+    "paused": "Tracking paused: the account was not found three times. If it is right, retry with Fetch now."
+  },
+  "content": {
+    "title": "Content (Instagram)",
+    "close": "Close",
+    "connecting": "Connecting…",
+    "fetching": "Fetching…",
+    "unit": "views · last 30 days",
+    "summary": "{n} Reels · {m, plural, one {# standout} other {# standouts}}",
+    "summaryTitle": "Last 30 days",
+    "stats": {
+      "views": "Views",
+      "reach": "Reach",
+      "likes": "Likes",
+      "comments": "Comments",
+      "saves": "Saves",
+      "shares": "Shares",
+      "followers": "Followers +/-"
+    },
+    "followerNeeds": "Follower data needs 100 followers",
+    "rateTitle": "Content → Followers",
+    "rateHow": "How it's calculated: net follower gain over the last 30 days ÷ total daily reach (approximate).",
+    "topTitle": "Top 5 posts",
+    "noTop": "Not enough posts to rank yet.",
+    "times": "{ratio}x",
+    "viewsN": "{n} views",
+    "savesN": "{n} saves",
+    "sharesN": "{n} shares",
+    "open": "Open on Instagram",
+    "refresh": "Fetch again",
+    "refreshing": "Fetching…",
+    "disconnect": "Disconnect",
+    "confirmRemove": "Yes, disconnect",
+    "removing": "Disconnecting…",
+    "cancel": "Cancel",
+    "removeWarn": "Disconnecting deletes the fetched content and daily numbers.",
+    "lastRun": "Last fetch: {date}",
+    "never": "Not fetched yet",
+    "errors": {
+      "unauthorized": "Connection needs to be renewed",
+      "addon_required": "Analytics add-on required",
+      "not_configured": "The Instagram connection is not set up yet.",
+      "rate_limited": "Too many requests. Try again shortly.",
+      "timeout": "The fetch timed out. Try again shortly.",
+      "busy": "Fetching right now. Check back shortly.",
+      "failed": "The fetch failed. Try again shortly.",
+      "auth": "You don't have access to this action. Sign in again.",
+      "daily": "You reached today's refresh limit. Try again tomorrow."
+    }
+  },
+  "profile": {
+    "title": "Get started",
+    "intro": "Type your Instagram account and I will fill in your business. Then you just say ✓ or ✎.",
+    "usernameLabel": "Your Instagram username",
+    "usernameHint": "youraccount, @youraccount or a profile link",
+    "start": "Start",
+    "looking": "Looking at your account…",
+    "skip": "Skip for now",
+    "draftTag": "draft",
+    "userTag": "confirmed",
+    "emptyTag": "empty",
+    "confirm": "✓ Correct",
+    "edit": "✎ Change",
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "emptyValue": "Still empty",
+    "fallbackNote": "I could not read enough from your account; fill in the cards yourself.",
+    "back": "Back to the map",
+    "cards": {
+      "product": "What you sell",
+      "audience": "Who you sell to",
+      "price": "Price level",
+      "channel": "Sales channel",
+      "goal": "Your goal",
+      "competitors": "Competitors"
+    },
+    "productType": {
+      "one_on_one": "One-on-one",
+      "group_program": "Group program",
+      "course": "Course",
+      "community": "Community",
+      "consulting": "Consulting"
+    },
+    "productTextLabel": "What you offer, briefly",
+    "audienceLabel": "Who it is for",
+    "healthLabel": "In health",
+    "healthYes": "Health niche",
+    "healthNo": "Not health",
+    "channelNames": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "site": "Website",
+      "dm": "DM"
+    },
+    "channelPrimary": "Main channel",
+    "channelSecondary": "Second channel",
+    "noSecond": "None",
+    "priceBand": {
+      "0": "Free",
+      "1": "Low",
+      "2": "Medium",
+      "3": "High",
+      "4": "Premium"
+    },
+    "followerBand": {
+      "0": "Under 1K",
+      "1": "1-5K",
+      "2": "5-10K",
+      "3": "10-50K",
+      "4": "50-100K",
+      "5": "Over 100K"
+    },
+    "salesLabel": "Monthly sales goal (units)",
+    "followerGoalLabel": "Follower goal",
+    "goalValue": "{n} sales per month",
+    "goalBand": "Followers: {band}",
+    "candidatesIntro": "Accounts like yours or ones you aim for. Pick up to {n}.",
+    "similar": "Similar",
+    "target": "Aim",
+    "why": "Why",
+    "reason": {
+      "keywords": "{n} shared keywords",
+      "hashtags": "shared hashtag: {terms}",
+      "hashtagsN": "{n} shared hashtags",
+      "size": "{ratio}x your follower count",
+      "language": "same language as you",
+      "seeds": "found from {n} sources",
+      "activity": "{n} posts in the last 30 days",
+      "keywordsGeneric": "keywords",
+      "hashtagsGeneric": "hashtags",
+      "sizeGeneric": "follower size",
+      "seedsGeneric": "found from several sources",
+      "activityGeneric": "posts regularly"
+    },
+    "addSelected": "Add selected ({n})",
+    "adding": "Adding…",
+    "reject": "Do not suggest",
+    "moreSuggestions": "More suggestions",
+    "loading": "Searching…",
+    "openProfile": "Open on Instagram",
+    "noCandidates": "No suggestions yet. You can also add competitors by hand from the map box.",
+    "budgetNote": "This month's suggestion allowance is used up; existing competitors are still tracked.",
+    "limitReached": "5 competitors reached.",
+    "quality": "Suggestion quality",
+    "qualityValue": "Suggestion quality {n}%",
+    "qualityHint": "+{n} for: {field}",
+    "qualityBand": {
+      "generic": "Generic suggestions",
+      "personal": "Personal suggestions",
+      "full": "Fully personal suggestions"
+    },
+    "qualityFields": {
+      "account": "account",
+      "product": "what you sell",
+      "audience": "who you sell to",
+      "price": "price",
+      "channel": "channel",
+      "goal": "goal",
+      "competitors": "competitors"
+    },
+    "chipAria": "Complete your profile",
+    "errors": {
+      "auth": "You are not allowed to do this. Sign in again.",
+      "invalid": "That value is not valid. Check it and try again.",
+      "no_profile": "Type your account first.",
+      "limit": "You can have 5 competitors at most.",
+      "budget": "This month's suggestion allowance is used up.",
+      "failed": "That failed. Try again in a moment.",
+      "daily": "You reached today's limit for adding. Try again tomorrow."
+    }
+  }
+}

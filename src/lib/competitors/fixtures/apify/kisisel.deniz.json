@@ -1,0 +1,189 @@
+{
+  "inputUrl": "https://www.instagram.com/kisisel.deniz",
+  "id": "11129399828",
+  "profilePicUrl": "https://example.invalid/pp/kisisel.deniz.jpg",
+  "private": false,
+  "username": "kisisel.deniz",
+  "fullName": "Deniz Aras",
+  "biography": "Bisiklet, kahve, bazen kod.",
+  "externalUrl": null,
+  "followersCount": 1280,
+  "followsCount": 410,
+  "postsCount": 96,
+  "verified": false,
+  "isBusinessAccount": false,
+  "businessCategoryName": null,
+  "latestPosts": [
+    {
+      "id": "3600882658564951270",
+      "shortCode": "vMlL9ofmyOv",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/vMlL9ofmyOv/",
+      "caption": "Yeni sezon hazır #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-11-12T05:00:00.000Z",
+      "likesCount": 22,
+      "commentsCount": 2
+    },
+    {
+      "id": "3600359898830996826",
+      "shortCode": "GeJqTwUqel_",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/GeJqTwUqel_/",
+      "caption": "Atölyeden notlar #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-11-09T20:00:00.000Z",
+      "likesCount": 42,
+      "commentsCount": 2
+    },
+    {
+      "id": "3600990729439537972",
+      "shortCode": "6IOksU2LNqB",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/6IOksU2LNqB/",
+      "caption": "Bu hafta ne denedik #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-11-07T07:00:00.000Z",
+      "likesCount": 46,
+      "commentsCount": 3,
+      "productType": "clips",
+      "videoDuration": 14,
+      "videoViewCount": 385
+    },
+    {
+      "id": "3600479642421705648",
+      "shortCode": "ayvfTd-nQHF",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/ayvfTd-nQHF/",
+      "caption": "Müşteri sorusu: cevabımız burada #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-11-04T18:00:00.000Z",
+      "likesCount": 35,
+      "commentsCount": 2
+    },
+    {
+      "id": "3600011497810482978",
+      "shortCode": "dfHTU2XRYA7",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/dfHTU2XRYA7/",
+      "caption": "Perde arkası #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-11-02T06:00:00.000Z",
+      "likesCount": 46,
+      "commentsCount": 1
+    },
+    {
+      "id": "3600825913822278380",
+      "shortCode": "bIc_za8QJIS",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/bIc_za8QJIS/",
+      "caption": "Yeni sezon hazır #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-10-30T19:00:00.000Z",
+      "likesCount": 119,
+      "commentsCount": 4
+    },
+    {
+      "id": "3600077671410748735",
+      "shortCode": "iaYvepdNT4B",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/iaYvepdNT4B/",
+      "caption": "Atölyeden notlar #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-10-28T09:00:00.000Z",
+      "likesCount": 40,
+      "commentsCount": 1
+    },
+    {
+      "id": "3600719618053641170",
+      "shortCode": "APTVqERuTGb",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/APTVqERuTGb/",
+      "caption": "Bu hafta ne denedik #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-10-25T22:00:00.000Z",
+      "likesCount": 34,
+      "commentsCount": 1
+    },
+    {
+      "id": "3600790674824267625",
+      "shortCode": "Teut73NgiVi",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/Teut73NgiVi/",
+      "caption": "Müşteri sorusu: cevabımız burada #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-10-23T07:00:00.000Z",
+      "likesCount": 48,
+      "commentsCount": 2
+    },
+    {
+      "id": "3600994516140548512",
+      "shortCode": "RK2h7-OAHw2",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/RK2h7-OAHw2/",
+      "caption": "Perde arkası #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-10-20T21:00:00.000Z",
+      "likesCount": 27,
+      "commentsCount": 2
+    },
+    {
+      "id": "3600800265512429177",
+      "shortCode": "ZV2Zrm8vFQY",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/ZV2Zrm8vFQY/",
+      "caption": "Yeni sezon hazır #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-10-18T08:00:00.000Z",
+      "likesCount": 26,
+      "commentsCount": 2
+    },
+    {
+      "id": "3600918307161657139",
+      "shortCode": "lhbkyYaABK_",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/lhbkyYaABK_/",
+      "caption": "Atölyeden notlar #kisisel #uretim",
+      "hashtags": [
+        "kisisel",
+        "uretim"
+      ],
+      "timestamp": "2026-10-15T18:00:00.000Z",
+      "likesCount": 38,
+      "commentsCount": 3
+    }
+  ]
+}

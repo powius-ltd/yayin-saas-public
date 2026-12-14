@@ -1,0 +1,264 @@
+{
+  "inputUrl": "https://www.instagram.com/demo.koc",
+  "id": "1000001",
+  "profilePicUrl": "https://example.invalid/pp/demo.koc.jpg",
+  "private": false,
+  "username": "demo.koc",
+  "fullName": "Demo Koç",
+  "biography": "Online beslenme ve yaşam koçu. 12 haftalık grup programı. Başvuru: wa.me/905550000000",
+  "externalUrl": "https://wa.me/905550000000",
+  "followersCount": 3200,
+  "followsCount": 410,
+  "postsCount": 96,
+  "verified": false,
+  "isBusinessAccount": true,
+  "businessCategoryName": "Health/Beauty",
+  "latestPosts": [
+    {
+      "id": "1000",
+      "shortCode": "dem100x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/dem100x/",
+      "caption": "Bu hafta danışanlarımla öğrendiklerim, kaydet #beslenme #saglikliyasam",
+      "hashtags": [
+        "beslenme",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-22T08:00:00.000Z",
+      "likesCount": 111,
+      "commentsCount": 5
+    },
+    {
+      "id": "1001",
+      "shortCode": "dem101x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/dem101x/",
+      "caption": "Kahvaltıda en sık yapılan hata ve çözümü #saglikliyasam #kocluk",
+      "hashtags": [
+        "saglikliyasam",
+        "kocluk"
+      ],
+      "timestamp": "2026-11-19T09:00:00.000Z",
+      "likesCount": 172,
+      "commentsCount": 5,
+      "productType": "clips",
+      "videoDuration": 31.0,
+      "videoViewCount": 3294,
+      "videoPlayCount": 4118
+    },
+    {
+      "id": "1002",
+      "shortCode": "dem102x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/dem102x/",
+      "caption": "12 haftalık grup programı için başvurular açık, DM'e yaz #kocluk #dyetisyen",
+      "hashtags": [
+        "kocluk",
+        "dyetisyen"
+      ],
+      "timestamp": "2026-11-17T10:00:00.000Z",
+      "likesCount": 560,
+      "commentsCount": 24
+    },
+    {
+      "id": "1003",
+      "shortCode": "dem103x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/dem103x/",
+      "caption": "Tabağını nasıl dengelersin, adım adım #dyetisyen #beslenme",
+      "hashtags": [
+        "dyetisyen",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-14T11:00:00.000Z",
+      "likesCount": 175,
+      "commentsCount": 5
+    },
+    {
+      "id": "1004",
+      "shortCode": "dem104x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/dem104x/",
+      "caption": "Soru cevap: akşam yemeği saat kaçta olmalı #beslenme #saglikliyasam",
+      "hashtags": [
+        "beslenme",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-11T12:00:00.000Z",
+      "likesCount": 100,
+      "commentsCount": 4,
+      "productType": "clips",
+      "videoDuration": 34.0,
+      "videoViewCount": 1855,
+      "videoPlayCount": 2319
+    },
+    {
+      "id": "1005",
+      "shortCode": "dem105x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/dem105x/",
+      "caption": "Danışan hikayesi: 8 kilo, sıfır diyet listesi #saglikliyasam #kocluk",
+      "hashtags": [
+        "saglikliyasam",
+        "kocluk"
+      ],
+      "timestamp": "2026-11-08T13:00:00.000Z",
+      "likesCount": 172,
+      "commentsCount": 4
+    },
+    {
+      "id": "1006",
+      "shortCode": "dem106x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/dem106x/",
+      "caption": "Alışveriş listem, link bio'da #kocluk #dyetisyen",
+      "hashtags": [
+        "kocluk",
+        "dyetisyen"
+      ],
+      "timestamp": "2026-11-05T14:00:00.000Z",
+      "likesCount": 141,
+      "commentsCount": 6
+    },
+    {
+      "id": "1007",
+      "shortCode": "dem107x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/dem107x/",
+      "caption": "Uyku ve kilo ilişkisi için kısa not #dyetisyen #beslenme",
+      "hashtags": [
+        "dyetisyen",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-02T15:00:00.000Z",
+      "likesCount": 120,
+      "commentsCount": 6,
+      "productType": "clips",
+      "videoDuration": 37.0,
+      "videoViewCount": 2766,
+      "videoPlayCount": 3458
+    },
+    {
+      "id": "1008",
+      "shortCode": "dem108x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/dem108x/",
+      "caption": "Online koçluk nasıl işliyor, merak edenlere #beslenme #saglikliyasam",
+      "hashtags": [
+        "beslenme",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-10-30T16:00:00.000Z",
+      "likesCount": 100,
+      "commentsCount": 2
+    },
+    {
+      "id": "1009",
+      "shortCode": "dem109x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/dem109x/",
+      "caption": "Sağlıklı atıştırmalık fikirleri #saglikliyasam #kocluk",
+      "hashtags": [
+        "saglikliyasam",
+        "kocluk"
+      ],
+      "timestamp": "2026-10-27T17:00:00.000Z",
+      "likesCount": 151,
+      "commentsCount": 7,
+      "productType": "clips",
+      "videoDuration": 39.0,
+      "videoViewCount": 2726,
+      "videoPlayCount": 3408
+    },
+    {
+      "id": "1010",
+      "shortCode": "dem110x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/dem110x/",
+      "caption": "Haftalık plan şablonu, yorumlara plan yaz #kocluk #dyetisyen",
+      "hashtags": [
+        "kocluk",
+        "dyetisyen"
+      ],
+      "timestamp": "2026-10-24T08:00:00.000Z",
+      "likesCount": 119,
+      "commentsCount": 4
+    },
+    {
+      "id": "1011",
+      "shortCode": "dem111x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/dem111x/",
+      "caption": "Bu ayın hedefi: düzenli öğün #dyetisyen #beslenme",
+      "hashtags": [
+        "dyetisyen",
+        "beslenme"
+      ],
+      "timestamp": "2026-10-21T09:00:00.000Z",
+      "likesCount": 100,
+      "commentsCount": 3
+    }
+  ],
+  "relatedProfiles": [
+    {
+      "username": "koc.ayse",
+      "full_name": "Koc Ayse",
+      "is_private": false
+    },
+    {
+      "username": "beslenme.notlari",
+      "full_name": "Beslenme Notlari",
+      "is_private": false
+    },
+    {
+      "username": "saglikli.mutfak.tr",
+      "full_name": "Saglikli Mutfak Tr",
+      "is_private": false
+    },
+    {
+      "username": "fit.rutin",
+      "full_name": "Fit Rutin",
+      "is_private": false
+    },
+    {
+      "username": "yasam.kocu.mert",
+      "full_name": "Yasam Kocu Mert",
+      "is_private": false
+    },
+    {
+      "username": "diyet.gunlugu",
+      "full_name": "Diyet Gunlugu",
+      "is_private": false
+    },
+    {
+      "username": "fitkoc.elif",
+      "full_name": "Fitkoc Elif",
+      "is_private": false
+    },
+    {
+      "username": "wellness.studio.tr",
+      "full_name": "Wellness Studio Tr",
+      "is_private": false
+    },
+    {
+      "username": "beslenme.okulu",
+      "full_name": "Beslenme Okulu",
+      "is_private": false
+    },
+    {
+      "username": "sisik.hesap",
+      "full_name": "Sisik Hesap",
+      "is_private": false
+    },
+    {
+      "username": "kisisel.deniz",
+      "full_name": "Kisisel Deniz",
+      "is_private": false
+    },
+    {
+      "username": "yok_hesap",
+      "full_name": "Yok_Hesap",
+      "is_private": false
+    }
+  ]
+}

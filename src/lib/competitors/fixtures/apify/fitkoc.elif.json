@@ -1,0 +1,202 @@
+{
+  "inputUrl": "https://www.instagram.com/fitkoc.elif",
+  "id": "1000003",
+  "profilePicUrl": "https://example.invalid/pp/fitkoc.elif.jpg",
+  "private": false,
+  "username": "fitkoc.elif",
+  "fullName": "Fitkoç Elif",
+  "biography": "Beslenme koçu. Online program ve topluluk. Başvuru DM.",
+  "externalUrl": "https://fitkocelif.example",
+  "followersCount": 38000,
+  "followsCount": 520,
+  "postsCount": 640,
+  "verified": false,
+  "isBusinessAccount": true,
+  "businessCategoryName": "Health/Beauty",
+  "latestPosts": [
+    {
+      "id": "3000",
+      "shortCode": "fit300x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/fit300x/",
+      "caption": "Bu hafta danışanlarımla öğrendiklerim, kaydet #beslenme #kocluk",
+      "hashtags": [
+        "beslenme",
+        "kocluk"
+      ],
+      "timestamp": "2026-11-22T08:00:00.000Z",
+      "likesCount": 779,
+      "commentsCount": 31
+    },
+    {
+      "id": "3001",
+      "shortCode": "fit301x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/fit301x/",
+      "caption": "Kahvaltıda en sık yapılan hata ve çözümü #kocluk #saglikliyasam",
+      "hashtags": [
+        "kocluk",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-19T09:00:00.000Z",
+      "likesCount": 863,
+      "commentsCount": 36,
+      "productType": "clips",
+      "videoDuration": 31.0,
+      "videoViewCount": 17610,
+      "videoPlayCount": 22013
+    },
+    {
+      "id": "3002",
+      "shortCode": "fit302x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/fit302x/",
+      "caption": "12 haftalık grup programı için başvurular açık, DM'e yaz #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-17T10:00:00.000Z",
+      "likesCount": 3600,
+      "commentsCount": 101
+    },
+    {
+      "id": "3003",
+      "shortCode": "fit303x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/fit303x/",
+      "caption": "Tabağını nasıl dengelersin, adım adım #beslenme #kocluk",
+      "hashtags": [
+        "beslenme",
+        "kocluk"
+      ],
+      "timestamp": "2026-11-14T11:00:00.000Z",
+      "likesCount": 1157,
+      "commentsCount": 39
+    },
+    {
+      "id": "3004",
+      "shortCode": "fit304x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/fit304x/",
+      "caption": "Soru cevap: akşam yemeği saat kaçta olmalı #kocluk #saglikliyasam",
+      "hashtags": [
+        "kocluk",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-11T12:00:00.000Z",
+      "likesCount": 777,
+      "commentsCount": 40,
+      "productType": "clips",
+      "videoDuration": 34.0,
+      "videoViewCount": 14696,
+      "videoPlayCount": 18370
+    },
+    {
+      "id": "3005",
+      "shortCode": "fit305x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/fit305x/",
+      "caption": "Danışan hikayesi: 8 kilo, sıfır diyet listesi #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-08T13:00:00.000Z",
+      "likesCount": 1156,
+      "commentsCount": 45
+    },
+    {
+      "id": "3006",
+      "shortCode": "fit306x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/fit306x/",
+      "caption": "Alışveriş listem, link bio'da #beslenme #kocluk",
+      "hashtags": [
+        "beslenme",
+        "kocluk"
+      ],
+      "timestamp": "2026-11-05T14:00:00.000Z",
+      "likesCount": 1032,
+      "commentsCount": 32
+    },
+    {
+      "id": "3007",
+      "shortCode": "fit307x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/fit307x/",
+      "caption": "Uyku ve kilo ilişkisi için kısa not #kocluk #saglikliyasam",
+      "hashtags": [
+        "kocluk",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-02T15:00:00.000Z",
+      "likesCount": 1029,
+      "commentsCount": 50,
+      "productType": "clips",
+      "videoDuration": 37.0,
+      "videoViewCount": 19985,
+      "videoPlayCount": 24982
+    },
+    {
+      "id": "3008",
+      "shortCode": "fit308x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/fit308x/",
+      "caption": "Online koçluk nasıl işliyor, merak edenlere #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-10-30T16:00:00.000Z",
+      "likesCount": 1096,
+      "commentsCount": 48
+    },
+    {
+      "id": "3009",
+      "shortCode": "fit309x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/fit309x/",
+      "caption": "Sağlıklı atıştırmalık fikirleri #beslenme #kocluk",
+      "hashtags": [
+        "beslenme",
+        "kocluk"
+      ],
+      "timestamp": "2026-10-27T17:00:00.000Z",
+      "likesCount": 670,
+      "commentsCount": 30,
+      "productType": "clips",
+      "videoDuration": 39.0,
+      "videoViewCount": 13449,
+      "videoPlayCount": 16812
+    },
+    {
+      "id": "3010",
+      "shortCode": "fit310x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/fit310x/",
+      "caption": "Haftalık plan şablonu, yorumlara plan yaz #kocluk #saglikliyasam",
+      "hashtags": [
+        "kocluk",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-10-24T08:00:00.000Z",
+      "likesCount": 819,
+      "commentsCount": 23
+    },
+    {
+      "id": "3011",
+      "shortCode": "fit311x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/fit311x/",
+      "caption": "Bu ayın hedefi: düzenli öğün #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-10-21T09:00:00.000Z",
+      "likesCount": 1175,
+      "commentsCount": 46
+    }
+  ]
+}

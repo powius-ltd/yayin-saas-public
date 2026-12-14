@@ -1,0 +1,202 @@
+{
+  "inputUrl": "https://www.instagram.com/beslenme.okulu",
+  "id": "1000005",
+  "profilePicUrl": "https://example.invalid/pp/beslenme.okulu.jpg",
+  "private": false,
+  "username": "beslenme.okulu",
+  "fullName": "Beslenme Okulu",
+  "biography": "Online beslenme kursu, 5 bin öğrenci. Kaydol: link bio'da.",
+  "externalUrl": "https://beslenmeokulu.example",
+  "followersCount": 81000,
+  "followsCount": 200,
+  "postsCount": 2100,
+  "verified": false,
+  "isBusinessAccount": true,
+  "businessCategoryName": "Health/Beauty",
+  "latestPosts": [
+    {
+      "id": "5000",
+      "shortCode": "bes500x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/bes500x/",
+      "caption": "Bu hafta danışanlarımla öğrendiklerim, kaydet #beslenme #kurs",
+      "hashtags": [
+        "beslenme",
+        "kurs"
+      ],
+      "timestamp": "2026-11-22T08:00:00.000Z",
+      "likesCount": 2612,
+      "commentsCount": 119
+    },
+    {
+      "id": "5001",
+      "shortCode": "bes501x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/bes501x/",
+      "caption": "Kahvaltıda en sık yapılan hata ve çözümü #kurs #saglikliyasam",
+      "hashtags": [
+        "kurs",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-19T09:00:00.000Z",
+      "likesCount": 2890,
+      "commentsCount": 146,
+      "productType": "clips",
+      "videoDuration": 31.0,
+      "videoViewCount": 62143,
+      "videoPlayCount": 77679
+    },
+    {
+      "id": "5002",
+      "shortCode": "bes502x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/bes502x/",
+      "caption": "12 haftalık grup programı için başvurular açık, DM'e yaz #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-17T10:00:00.000Z",
+      "likesCount": 9200,
+      "commentsCount": 264
+    },
+    {
+      "id": "5003",
+      "shortCode": "bes503x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/bes503x/",
+      "caption": "Tabağını nasıl dengelersin, adım adım #beslenme #kurs",
+      "hashtags": [
+        "beslenme",
+        "kurs"
+      ],
+      "timestamp": "2026-11-14T11:00:00.000Z",
+      "likesCount": 2359,
+      "commentsCount": 119
+    },
+    {
+      "id": "5004",
+      "shortCode": "bes504x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/bes504x/",
+      "caption": "Soru cevap: akşam yemeği saat kaçta olmalı #kurs #saglikliyasam",
+      "hashtags": [
+        "kurs",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-11T12:00:00.000Z",
+      "likesCount": -1,
+      "commentsCount": 131,
+      "productType": "clips",
+      "videoDuration": 34.0,
+      "videoViewCount": -15,
+      "videoPlayCount": -19
+    },
+    {
+      "id": "5005",
+      "shortCode": "bes505x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/bes505x/",
+      "caption": "Danışan hikayesi: 8 kilo, sıfır diyet listesi #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-11-08T13:00:00.000Z",
+      "likesCount": 2365,
+      "commentsCount": 80
+    },
+    {
+      "id": "5006",
+      "shortCode": "bes506x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/bes506x/",
+      "caption": "Alışveriş listem, link bio'da #beslenme #kurs",
+      "hashtags": [
+        "beslenme",
+        "kurs"
+      ],
+      "timestamp": "2026-11-05T14:00:00.000Z",
+      "likesCount": 2485,
+      "commentsCount": 103
+    },
+    {
+      "id": "5007",
+      "shortCode": "bes507x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/bes507x/",
+      "caption": "Uyku ve kilo ilişkisi için kısa not #kurs #saglikliyasam",
+      "hashtags": [
+        "kurs",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-11-02T15:00:00.000Z",
+      "likesCount": 1631,
+      "commentsCount": 54,
+      "productType": "clips",
+      "videoDuration": 37.0,
+      "videoViewCount": 27862,
+      "videoPlayCount": 34828
+    },
+    {
+      "id": "5008",
+      "shortCode": "bes508x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/bes508x/",
+      "caption": "Online koçluk nasıl işliyor, merak edenlere #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-10-30T16:00:00.000Z",
+      "likesCount": 3085,
+      "commentsCount": 143
+    },
+    {
+      "id": "5009",
+      "shortCode": "bes509x",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/bes509x/",
+      "caption": "Sağlıklı atıştırmalık fikirleri #beslenme #kurs",
+      "hashtags": [
+        "beslenme",
+        "kurs"
+      ],
+      "timestamp": "2026-10-27T17:00:00.000Z",
+      "likesCount": 1866,
+      "commentsCount": 87,
+      "productType": "clips",
+      "videoDuration": 39.0,
+      "videoViewCount": 29356,
+      "videoPlayCount": 36695
+    },
+    {
+      "id": "5010",
+      "shortCode": "bes510x",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/bes510x/",
+      "caption": "Haftalık plan şablonu, yorumlara plan yaz #kurs #saglikliyasam",
+      "hashtags": [
+        "kurs",
+        "saglikliyasam"
+      ],
+      "timestamp": "2026-10-24T08:00:00.000Z",
+      "likesCount": 2604,
+      "commentsCount": 80
+    },
+    {
+      "id": "5011",
+      "shortCode": "bes511x",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/bes511x/",
+      "caption": "Bu ayın hedefi: düzenli öğün #saglikliyasam #beslenme",
+      "hashtags": [
+        "saglikliyasam",
+        "beslenme"
+      ],
+      "timestamp": "2026-10-21T09:00:00.000Z",
+      "likesCount": 1612,
+      "commentsCount": 78
+    }
+  ]
+}

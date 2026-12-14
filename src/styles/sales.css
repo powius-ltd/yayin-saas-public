@@ -1,0 +1,12 @@
+/* Satış kutusu: panel içeriği. Panel/scrim/form iskeleti competitors.css, stat-grid content.css; yalnız tokens.css değişkenleri. */
+.sales-upload{display:flex;flex-direction:column;gap:var(--sp-3)}
+.sales-pick{position:relative;display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;cursor:pointer}
+.sales-pick:focus-within{outline:2px solid var(--text);outline-offset:2px}
+.sales-pick.is-busy{opacity:.55;cursor:default}
+.sales-select{min-height:var(--touch-min);padding:0 var(--sp-3);border:1px solid var(--line-strong);border-radius:var(--radius-m);background:var(--surface);width:100%;max-width:100%;font:inherit}
+.sales-map{padding:var(--sp-4);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface-faint);gap:var(--sp-4)}
+.sales-totals{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--sp-2)}
+.sales-totals li{display:flex;align-items:baseline;justify-content:space-between;gap:var(--sp-3);padding:var(--sp-3) var(--sp-4);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface)}
+.sales-totals b{font-size:var(--fs-l);font-weight:var(--fw-bold)}
+.sales-report{display:flex;flex-direction:column;gap:var(--sp-1);padding:var(--sp-3) var(--sp-4);border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface)}
+.sales-errors{margin:0;padding-left:var(--sp-5);font-size:var(--fs-s)}

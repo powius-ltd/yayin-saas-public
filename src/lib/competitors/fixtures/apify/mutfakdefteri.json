@@ -1,0 +1,226 @@
+{
+  "inputUrl": "https://www.instagram.com/mutfakdefteri",
+  "id": "11129399828",
+  "profilePicUrl": "https://example.invalid/pp/mutfakdefteri.jpg",
+  "private": false,
+  "username": "mutfakdefteri",
+  "fullName": "Mutfak Defteri",
+  "biography": "Üç malzemeli tarifler. Her gün bir kısa video.",
+  "externalUrl": "https://mutfakdefteri.example",
+  "followersCount": 96350,
+  "followsCount": 88,
+  "postsCount": 1204,
+  "verified": false,
+  "isBusinessAccount": true,
+  "businessCategoryName": "Digital Creator",
+  "latestPosts": [
+    {
+      "id": "3600839452869957313",
+      "shortCode": "oTUNg90AtNF",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/oTUNg90AtNF/",
+      "caption": "Yeni sezon hazır #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-11-12T05:00:00.000Z",
+      "likesCount": 589,
+      "commentsCount": 32,
+      "productType": "clips",
+      "videoDuration": 41.7,
+      "videoViewCount": 3795,
+      "videoPlayCount": 5412
+    },
+    {
+      "id": "3600913037701509893",
+      "shortCode": "N2OMyKtXg8w",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/N2OMyKtXg8w/",
+      "caption": "Atölyeden notlar #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-11-09T17:00:00.000Z",
+      "likesCount": 4474,
+      "commentsCount": 279,
+      "productType": "clips",
+      "videoDuration": 44.5,
+      "videoViewCount": 52206,
+      "videoPlayCount": 68318
+    },
+    {
+      "id": "3600775593015365302",
+      "shortCode": "58zpU6NZzKr",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/58zpU6NZzKr/",
+      "caption": "Bu hafta ne denedik #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-11-07T05:00:00.000Z",
+      "likesCount": 912,
+      "commentsCount": 28,
+      "productType": "clips",
+      "videoDuration": 35.3,
+      "videoViewCount": 9340,
+      "videoPlayCount": 14716
+    },
+    {
+      "id": "3600307162488577887",
+      "shortCode": "DAMpFk7sLLu",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/DAMpFk7sLLu/",
+      "caption": "Müşteri sorusu: cevabımız burada #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-11-04T19:00:00.000Z",
+      "likesCount": 751,
+      "commentsCount": 25,
+      "productType": "clips",
+      "videoDuration": 45.2,
+      "videoViewCount": 8905,
+      "videoPlayCount": 14423
+    },
+    {
+      "id": "3600111488140653818",
+      "shortCode": "KqoNaPPj-Bt",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/KqoNaPPj-Bt/",
+      "caption": "Perde arkası #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-11-02T08:00:00.000Z",
+      "likesCount": 557,
+      "commentsCount": 44,
+      "productType": "clips",
+      "videoDuration": 35.2,
+      "videoViewCount": 6372,
+      "videoPlayCount": 10762
+    },
+    {
+      "id": "3600972069676034152",
+      "shortCode": "MDynlstmmOv",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/MDynlstmmOv/",
+      "caption": "Yeni sezon hazır #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-10-30T21:00:00.000Z",
+      "likesCount": 1148,
+      "commentsCount": 76,
+      "productType": "clips",
+      "videoDuration": 15.6,
+      "videoViewCount": 8220,
+      "videoPlayCount": 13659
+    },
+    {
+      "id": "3600492404200136661",
+      "shortCode": "ERA1jQl6JPi",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/ERA1jQl6JPi/",
+      "caption": "Atölyeden notlar #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-10-28T10:00:00.000Z",
+      "likesCount": 3493,
+      "commentsCount": 191,
+      "productType": "clips",
+      "videoDuration": 36.1,
+      "videoViewCount": 33580,
+      "videoPlayCount": 40591
+    },
+    {
+      "id": "3600462424134602770",
+      "shortCode": "affH06PyiXQ",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/affH06PyiXQ/",
+      "caption": "Bu hafta ne denedik #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-10-25T20:00:00.000Z",
+      "likesCount": 993,
+      "commentsCount": 56,
+      "productType": "clips",
+      "videoDuration": 19.4,
+      "videoViewCount": 6930,
+      "videoPlayCount": 8839
+    },
+    {
+      "id": "3600309840287780389",
+      "shortCode": "yxIo1q-HuKy",
+      "type": "Sidecar",
+      "url": "https://www.instagram.com/p/yxIo1q-HuKy/",
+      "caption": "Müşteri sorusu: cevabımız burada #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-10-23T06:00:00.000Z",
+      "likesCount": 1060,
+      "commentsCount": 60
+    },
+    {
+      "id": "3600194822043413296",
+      "shortCode": "5SAG2s9MK3R",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/5SAG2s9MK3R/",
+      "caption": "Perde arkası #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-10-20T22:00:00.000Z",
+      "likesCount": 1020,
+      "commentsCount": 61,
+      "productType": "clips",
+      "videoDuration": 12.8,
+      "videoViewCount": 13495,
+      "videoPlayCount": 18079
+    },
+    {
+      "id": "3600826588664436712",
+      "shortCode": "O3nJccUZ0Ve",
+      "type": "Image",
+      "url": "https://www.instagram.com/p/O3nJccUZ0Ve/",
+      "caption": "Yeni sezon hazır #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-10-18T08:00:00.000Z",
+      "likesCount": 591,
+      "commentsCount": 31
+    },
+    {
+      "id": "3600620450105285272",
+      "shortCode": "OkI0T9LXA9X",
+      "type": "Video",
+      "url": "https://www.instagram.com/reel/OkI0T9LXA9X/",
+      "caption": "Atölyeden notlar #mutfakdefteri #uretim",
+      "hashtags": [
+        "mutfakdefteri",
+        "uretim"
+      ],
+      "timestamp": "2026-10-15T19:00:00.000Z",
+      "likesCount": 1159,
+      "commentsCount": 89,
+      "productType": "clips",
+      "videoDuration": 20.4,
+      "videoViewCount": 15174,
+      "videoPlayCount": 21293
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+order_ref;placed_on;customer;total;item
+A-1;{{D0}};buyer.five@example.com;29,90;Ebook
+A-2;{{D0}};buyer.six@example.com;29,90;Ebook

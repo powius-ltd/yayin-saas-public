@@ -1,0 +1,1376 @@
+{
+  "_reference_date": "2026-11-22",
+  "account": {
+    "accountId": "acc_full",
+    "username": "atolyenova_demo",
+    "followersCount": 1840
+  },
+  "analytics": {
+    "overview": {
+      "totalPosts": 19
+    },
+    "posts": [
+      {
+        "postId": "zp_001",
+        "publishedAt": "2026-11-21T09:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/1.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 1: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 946,
+          "likes": 56,
+          "comments": 4,
+          "shares": 6,
+          "saves": 11,
+          "clicks": 0,
+          "views": 1394
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000001",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO001/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_002",
+        "publishedAt": "2026-11-19T10:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/2.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 2: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 911,
+          "likes": 54,
+          "comments": 4,
+          "shares": 6,
+          "saves": 10,
+          "clicks": 0,
+          "views": 1590
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000002",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO002/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_003",
+        "publishedAt": "2026-11-18T11:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/3.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 3: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 1040,
+          "likes": 62,
+          "comments": 4,
+          "shares": 7,
+          "saves": 12,
+          "clicks": 0,
+          "views": 1521
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000003",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO003/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_004",
+        "publishedAt": "2026-11-16T12:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/4.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 4: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 1103,
+          "likes": 66,
+          "comments": 5,
+          "shares": 7,
+          "saves": 13,
+          "clicks": 0,
+          "views": 1234
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000004",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO004/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_005",
+        "publishedAt": "2026-11-14T13:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/5.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 5: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 1070,
+          "likes": 64,
+          "comments": 5,
+          "shares": 7,
+          "saves": 12,
+          "clicks": 0,
+          "views": 1222
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000005",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO005/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_006",
+        "publishedAt": "2026-11-12T14:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/6.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 6: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 3127,
+          "likes": 187,
+          "comments": 14,
+          "shares": 22,
+          "saves": 37,
+          "clicks": 0,
+          "views": 4222
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000006",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO006/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_007",
+        "publishedAt": "2026-11-10T15:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/7.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 7: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 1243,
+          "likes": 74,
+          "comments": 5,
+          "shares": 8,
+          "saves": 14,
+          "clicks": 0,
+          "views": 1454
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000007",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO007/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_008",
+        "publishedAt": "2026-11-08T16:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/8.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 8: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 978,
+          "likes": 58,
+          "comments": 4,
+          "shares": 6,
+          "saves": 11,
+          "clicks": 0,
+          "views": 1274
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000008",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO008/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_009",
+        "publishedAt": "2026-11-06T17:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/9.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 9: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 1296,
+          "likes": 77,
+          "comments": 6,
+          "shares": 9,
+          "saves": 15,
+          "clicks": 0,
+          "views": 1576
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000009",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO009/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_010",
+        "publishedAt": "2026-11-03T09:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/10.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 10: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 1054,
+          "likes": 63,
+          "comments": 5,
+          "shares": 7,
+          "saves": 12,
+          "clicks": 0,
+          "views": 1546
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000010",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO010/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_011",
+        "publishedAt": "2026-11-01T10:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/11.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 11: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 900,
+          "likes": 54,
+          "comments": 4,
+          "shares": 6,
+          "saves": 10,
+          "clicks": 0,
+          "views": 1785
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000011",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO011/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_012",
+        "publishedAt": "2026-10-30T11:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/12.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 12: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 1007,
+          "likes": 60,
+          "comments": 4,
+          "shares": 7,
+          "saves": 12,
+          "clicks": 0,
+          "views": 1715
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000012",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO012/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_013",
+        "publishedAt": "2026-10-27T12:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/13.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 13: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 931,
+          "likes": 55,
+          "comments": 4,
+          "shares": 6,
+          "saves": 11,
+          "clicks": 0,
+          "views": 1286
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000013",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO013/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_014",
+        "publishedAt": "2026-10-25T13:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/14.jpg",
+        "mediaType": "reel",
+        "content": "Demo gönderi 14: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 1239,
+          "likes": 74,
+          "comments": 5,
+          "shares": 8,
+          "saves": 14,
+          "clicks": 0,
+          "views": 1385
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000014",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO014/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_015",
+        "publishedAt": "2026-11-20T14:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/15.jpg",
+        "mediaType": "image",
+        "content": "Demo gönderi 15: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 479,
+          "likes": 28,
+          "comments": 2,
+          "shares": 3,
+          "saves": 5,
+          "clicks": 0,
+          "views": null
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000015",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO015/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_016",
+        "publishedAt": "2026-11-13T15:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/16.jpg",
+        "mediaType": "image",
+        "content": "Demo gönderi 16: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 511,
+          "likes": 30,
+          "comments": 2,
+          "shares": 3,
+          "saves": 6,
+          "clicks": 0,
+          "views": null
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000016",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO016/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_017",
+        "publishedAt": "2026-11-05T16:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/17.jpg",
+        "mediaType": "image",
+        "content": "Demo gönderi 17: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 580,
+          "likes": 34,
+          "comments": 2,
+          "shares": 4,
+          "saves": 6,
+          "clicks": 0,
+          "views": null
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000017",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO017/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_018",
+        "publishedAt": "2026-10-29T17:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/18.jpg",
+        "mediaType": "carousel",
+        "content": "Demo gönderi 18: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 784,
+          "likes": 47,
+          "comments": 3,
+          "shares": 5,
+          "saves": 9,
+          "clicks": 0,
+          "views": 996
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000018",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO018/"
+          }
+        ]
+      },
+      {
+        "postId": "zp_019",
+        "publishedAt": "2026-10-20T09:30:00Z",
+        "thumbnailUrl": "https://cdn.example.test/thumb/19.jpg",
+        "mediaType": "image",
+        "content": "Demo gönderi 19: atölye notları",
+        "analytics": {
+          "impressions": null,
+          "reach": 453,
+          "likes": 27,
+          "comments": 2,
+          "shares": 3,
+          "saves": 5,
+          "clicks": 0,
+          "views": null
+        },
+        "platformAnalytics": [
+          {
+            "platform": "instagram",
+            "platformPostId": "1790000019",
+            "platformPostUrl": "https://www.instagram.com/reel/DEMO019/"
+          }
+        ]
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 50,
+      "total": 19,
+      "pages": 1
+    },
+    "accounts": [
+      {
+        "_id": "acc_full",
+        "platform": "instagram"
+      }
+    ],
+    "hasAnalyticsAccess": true
+  },
+  "reachSeries": {
+    "metrics": {
+      "reach": {
+        "total": 26857,
+        "values": [
+          {
+            "date": "2026-10-24",
+            "value": 874
+          },
+          {
+            "date": "2026-10-25",
+            "value": 1092
+          },
+          {
+            "date": "2026-10-26",
+            "value": 873
+          },
+          {
+            "date": "2026-10-27",
+            "value": 732
+          },
+          {
+            "date": "2026-10-28",
+            "value": 886
+          },
+          {
+            "date": "2026-10-29",
+            "value": 1058
+          },
+          {
+            "date": "2026-10-30",
+            "value": 871
+          },
+          {
+            "date": "2026-10-31",
+            "value": 678
+          },
+          {
+            "date": "2026-11-01",
+            "value": 951
+          },
+          {
+            "date": "2026-11-02",
+            "value": 1150
+          },
+          {
+            "date": "2026-11-03",
+            "value": 981
+          },
+          {
+            "date": "2026-11-04",
+            "value": 638
+          },
+          {
+            "date": "2026-11-05",
+            "value": 664
+          },
+          {
+            "date": "2026-11-06",
+            "value": 732
+          },
+          {
+            "date": "2026-11-07",
+            "value": 953
+          },
+          {
+            "date": "2026-11-08",
+            "value": 806
+          },
+          {
+            "date": "2026-11-09",
+            "value": 1084
+          },
+          {
+            "date": "2026-11-10",
+            "value": 756
+          },
+          {
+            "date": "2026-11-11",
+            "value": 899
+          },
+          {
+            "date": "2026-11-12",
+            "value": 876
+          },
+          {
+            "date": "2026-11-13",
+            "value": 849
+          },
+          {
+            "date": "2026-11-14",
+            "value": 1167
+          },
+          {
+            "date": "2026-11-15",
+            "value": 1012
+          },
+          {
+            "date": "2026-11-16",
+            "value": 1039
+          },
+          {
+            "date": "2026-11-17",
+            "value": 786
+          },
+          {
+            "date": "2026-11-18",
+            "value": 934
+          },
+          {
+            "date": "2026-11-19",
+            "value": 846
+          },
+          {
+            "date": "2026-11-20",
+            "value": 838
+          },
+          {
+            "date": "2026-11-21",
+            "value": 1087
+          },
+          {
+            "date": "2026-11-22",
+            "value": 745
+          }
+        ]
+      }
+    },
+    "unavailableMetrics": [],
+    "dataDelay": "up to 48h"
+  },
+  "dailyTotals": [
+    {
+      "date": "2026-10-24",
+      "metrics": {
+        "views": {
+          "total": 1485
+        },
+        "accounts_engaged": {
+          "total": 78
+        },
+        "total_interactions": {
+          "total": 104
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-10-25",
+      "metrics": {
+        "views": {
+          "total": 1856
+        },
+        "accounts_engaged": {
+          "total": 98
+        },
+        "total_interactions": {
+          "total": 131
+        },
+        "profile_links_taps": {
+          "total": 10
+        },
+        "follows_and_unfollows": {
+          "total": 4
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-10-26",
+      "metrics": {
+        "views": {
+          "total": 1484
+        },
+        "accounts_engaged": {
+          "total": 78
+        },
+        "total_interactions": {
+          "total": 104
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-10-27",
+      "metrics": {
+        "views": {
+          "total": 1244
+        },
+        "accounts_engaged": {
+          "total": 65
+        },
+        "total_interactions": {
+          "total": 87
+        },
+        "profile_links_taps": {
+          "total": 7
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-10-28",
+      "metrics": {
+        "views": {
+          "total": 1506
+        },
+        "accounts_engaged": {
+          "total": 79
+        },
+        "total_interactions": {
+          "total": 106
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-10-29",
+      "metrics": {
+        "views": {
+          "total": 1798
+        },
+        "accounts_engaged": {
+          "total": 95
+        },
+        "total_interactions": {
+          "total": 126
+        },
+        "profile_links_taps": {
+          "total": 10
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-10-30",
+      "metrics": {
+        "views": {
+          "total": 1480
+        },
+        "accounts_engaged": {
+          "total": 78
+        },
+        "total_interactions": {
+          "total": 104
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 2
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-10-31",
+      "metrics": {
+        "views": {
+          "total": 1152
+        },
+        "accounts_engaged": {
+          "total": 61
+        },
+        "total_interactions": {
+          "total": 81
+        },
+        "profile_links_taps": {
+          "total": 6
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-01",
+      "metrics": {
+        "views": {
+          "total": 1616
+        },
+        "accounts_engaged": {
+          "total": 85
+        },
+        "total_interactions": {
+          "total": 114
+        },
+        "profile_links_taps": {
+          "total": 9
+        },
+        "follows_and_unfollows": {
+          "total": 4
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-02",
+      "metrics": {
+        "views": {
+          "total": 1955
+        },
+        "accounts_engaged": {
+          "total": 103
+        },
+        "total_interactions": {
+          "total": 138
+        },
+        "profile_links_taps": {
+          "total": 11
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-03",
+      "metrics": {
+        "views": {
+          "total": 1667
+        },
+        "accounts_engaged": {
+          "total": 88
+        },
+        "total_interactions": {
+          "total": 117
+        },
+        "profile_links_taps": {
+          "total": 9
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-04",
+      "metrics": {
+        "views": {
+          "total": 1084
+        },
+        "accounts_engaged": {
+          "total": 57
+        },
+        "total_interactions": {
+          "total": 76
+        },
+        "profile_links_taps": {
+          "total": 6
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-05",
+      "metrics": {
+        "views": {
+          "total": 1128
+        },
+        "accounts_engaged": {
+          "total": 59
+        },
+        "total_interactions": {
+          "total": 79
+        },
+        "profile_links_taps": {
+          "total": 6
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-06",
+      "metrics": {
+        "views": {
+          "total": 1244
+        },
+        "accounts_engaged": {
+          "total": 65
+        },
+        "total_interactions": {
+          "total": 87
+        },
+        "profile_links_taps": {
+          "total": 7
+        },
+        "follows_and_unfollows": {
+          "total": 2
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-07",
+      "metrics": {
+        "views": {
+          "total": 1620
+        },
+        "accounts_engaged": {
+          "total": 85
+        },
+        "total_interactions": {
+          "total": 114
+        },
+        "profile_links_taps": {
+          "total": 9
+        },
+        "follows_and_unfollows": {
+          "total": 4
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-08",
+      "metrics": {
+        "views": {
+          "total": 1370
+        },
+        "accounts_engaged": {
+          "total": 72
+        },
+        "total_interactions": {
+          "total": 96
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-09",
+      "metrics": {
+        "views": {
+          "total": 1842
+        },
+        "accounts_engaged": {
+          "total": 97
+        },
+        "total_interactions": {
+          "total": 130
+        },
+        "profile_links_taps": {
+          "total": 10
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-10",
+      "metrics": {
+        "views": {
+          "total": 1285
+        },
+        "accounts_engaged": {
+          "total": 68
+        },
+        "total_interactions": {
+          "total": 90
+        },
+        "profile_links_taps": {
+          "total": 7
+        },
+        "follows_and_unfollows": {
+          "total": 3
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-11",
+      "metrics": {
+        "views": {
+          "total": 1528
+        },
+        "accounts_engaged": {
+          "total": 80
+        },
+        "total_interactions": {
+          "total": 107
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-12",
+      "metrics": {
+        "views": {
+          "total": 1489
+        },
+        "accounts_engaged": {
+          "total": 78
+        },
+        "total_interactions": {
+          "total": 105
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 3
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-13",
+      "metrics": {
+        "views": {
+          "total": 1443
+        },
+        "accounts_engaged": {
+          "total": 76
+        },
+        "total_interactions": {
+          "total": 101
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-14",
+      "metrics": {
+        "views": {
+          "total": 1983
+        },
+        "accounts_engaged": {
+          "total": 105
+        },
+        "total_interactions": {
+          "total": 140
+        },
+        "profile_links_taps": {
+          "total": 11
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-15",
+      "metrics": {
+        "views": {
+          "total": 1720
+        },
+        "accounts_engaged": {
+          "total": 91
+        },
+        "total_interactions": {
+          "total": 121
+        },
+        "profile_links_taps": {
+          "total": 10
+        },
+        "follows_and_unfollows": {
+          "total": 3
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-16",
+      "metrics": {
+        "views": {
+          "total": 1766
+        },
+        "accounts_engaged": {
+          "total": 93
+        },
+        "total_interactions": {
+          "total": 124
+        },
+        "profile_links_taps": {
+          "total": 10
+        },
+        "follows_and_unfollows": {
+          "total": 5
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-17",
+      "metrics": {
+        "views": {
+          "total": 1336
+        },
+        "accounts_engaged": {
+          "total": 70
+        },
+        "total_interactions": {
+          "total": 94
+        },
+        "profile_links_taps": {
+          "total": 7
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-18",
+      "metrics": {
+        "views": {
+          "total": 1587
+        },
+        "accounts_engaged": {
+          "total": 84
+        },
+        "total_interactions": {
+          "total": 112
+        },
+        "profile_links_taps": {
+          "total": 9
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-19",
+      "metrics": {
+        "views": {
+          "total": 1438
+        },
+        "accounts_engaged": {
+          "total": 76
+        },
+        "total_interactions": {
+          "total": 101
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 3
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-20",
+      "metrics": {
+        "views": {
+          "total": 1424
+        },
+        "accounts_engaged": {
+          "total": 75
+        },
+        "total_interactions": {
+          "total": 100
+        },
+        "profile_links_taps": {
+          "total": 8
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-21",
+      "metrics": {
+        "views": {
+          "total": 1847
+        },
+        "accounts_engaged": {
+          "total": 97
+        },
+        "total_interactions": {
+          "total": 130
+        },
+        "profile_links_taps": {
+          "total": 10
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    },
+    {
+      "date": "2026-11-22",
+      "metrics": {
+        "views": {
+          "total": 1266
+        },
+        "accounts_engaged": {
+          "total": 67
+        },
+        "total_interactions": {
+          "total": 89
+        },
+        "profile_links_taps": {
+          "total": 7
+        },
+        "follows_and_unfollows": {
+          "total": 1
+        }
+      },
+      "unavailableMetrics": []
+    }
+  ],
+  "followerStats": {
+    "accounts": [
+      {
+        "accountId": "acc_full",
+        "stats": [
+          {
+            "date": "2026-10-24",
+            "followers": 1755
+          },
+          {
+            "date": "2026-10-25",
+            "followers": 1759
+          },
+          {
+            "date": "2026-10-26",
+            "followers": 1764
+          },
+          {
+            "date": "2026-10-27",
+            "followers": 1769
+          },
+          {
+            "date": "2026-10-28",
+            "followers": 1774
+          },
+          {
+            "date": "2026-10-29",
+            "followers": 1775
+          },
+          {
+            "date": "2026-10-30",
+            "followers": 1777
+          },
+          {
+            "date": "2026-10-31",
+            "followers": 1778
+          },
+          {
+            "date": "2026-11-01",
+            "followers": 1782
+          },
+          {
+            "date": "2026-11-02",
+            "followers": 1787
+          },
+          {
+            "date": "2026-11-03",
+            "followers": 1792
+          },
+          {
+            "date": "2026-11-04",
+            "followers": 1797
+          },
+          {
+            "date": "2026-11-05",
+            "followers": 1798
+          },
+          {
+            "date": "2026-11-06",
+            "followers": 1800
+          },
+          {
+            "date": "2026-11-07",
+            "followers": 1804
+          },
+          {
+            "date": "2026-11-08",
+            "followers": 1809
+          },
+          {
+            "date": "2026-11-09",
+            "followers": 1814
+          },
+          {
+            "date": "2026-11-10",
+            "followers": 1817
+          },
+          {
+            "date": "2026-11-11",
+            "followers": 1818
+          },
+          {
+            "date": "2026-11-12",
+            "followers": 1821
+          },
+          {
+            "date": "2026-11-13",
+            "followers": 1826
+          },
+          {
+            "date": "2026-11-14",
+            "followers": 1827
+          },
+          {
+            "date": "2026-11-15",
+            "followers": 1830
+          },
+          {
+            "date": "2026-11-16",
+            "followers": 1835
+          },
+          {
+            "date": "2026-11-17",
+            "followers": 1836
+          },
+          {
+            "date": "2026-11-18",
+            "followers": 1837
+          },
+          {
+            "date": "2026-11-19",
+            "followers": 1840
+          },
+          {
+            "date": "2026-11-20",
+            "followers": 1841
+          },
+          {
+            "date": "2026-11-21",
+            "followers": 1842
+          },
+          {
+            "date": "2026-11-22",
+            "followers": 1843
+          }
+        ]
+      }
+    ]
+  }
+}
